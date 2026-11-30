@@ -1,6 +1,13 @@
 {
-  "generated": "2026-11-19T05:25:23.029Z",
+  "generated": "2026-11-30T09:20:33.216Z",
   "dates": [
+    {
+      "date": "2026-11-30",
+      "reports": [
+        "ai-weekly",
+        "ai-weekly-en"
+      ]
+    },
     {
       "date": "2026-11-19",
       "reports": [

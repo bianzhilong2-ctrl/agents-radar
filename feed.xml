@@ -6,7 +6,426 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://duanyytop.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 09:20:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:39:00 +0000</lastBuildDate>
+    <item>
+      <title>AI 工具生态月报 2026-12-02</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-02/ai-monthly</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-02/ai-monthly</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI 工具生态月报 2026-11 数据来源: 3 份周报 | 生成时间: 2026-12-01 18:37 UTC AI 工具生态月报 — 2026年11月 报告撰写人：AI 开源生态技术分析师 数据基础：基于 agents-radar 社区日报及周报（2026-W45, W47, W49）的综合分析。本报告注意到数据窗口为不连续快照（10-29, 11-01, 11-03, 11-19），11-01及11-03日报部分配因生成失败，11-19部分链路数据缺失。所有结论基于可提取的时间序列数据与跨周观测到的趋势变化。 1. 月度要闻 — 11月关键里程碑（时间顺序） 本月共标记 8 条以上具里程碑意义的事件，按时间顺序排列： 日期 事件 核心影响 10月23日 DeepSeek 获得 150 亿美元融资 中国阵营在全球前沿模型赛道直接对抗 OpenAI/Anthropic，资本热度峰值，标志 AI 地缘竞争进入白热化阶段。 10月24日 瑞典政府办公室宣布禁用 ChatGPT 和 Claude 全球范围内首现主动禁止特定生成式 AI 的政府行为，引发对 AI 数据主权、合规性及跨境服...</description>
+      <content:encoded><![CDATA[<h1>AI 工具生态月报 2026-11</h1>
+<blockquote>
+<p>数据来源: 3 份周报 | 生成时间: 2026-12-01 18:37 UTC</p>
+</blockquote>
+<hr>
+<h1>AI 工具生态月报 — 2026年11月</h1>
+<p><strong>报告撰写人</strong>：AI 开源生态技术分析师
+<strong>数据基础</strong>：基于 <code>agents-radar</code> 社区日报及周报（2026-W45, W47, W49）的综合分析。本报告注意到数据窗口为不连续快照（10-29, 11-01, 11-03, 11-19），11-01及11-03日报部分配因生成失败，11-19部分链路数据缺失。所有结论基于<strong>可提取的时间序列数据</strong>与<strong>跨周观测到的趋势变化</strong>。</p>
+<hr>
+<h2>1. 月度要闻 — 11月关键里程碑（时间顺序）</h2>
+<p>本月共标记 8 条以上具里程碑意义的事件，按时间顺序排列：</p>
+<table>
+<thead>
+<tr>
+<th align="left">日期</th>
+<th align="left">事件</th>
+<th align="left">核心影响</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>10月23日</strong></td>
+<td align="left"><strong>DeepSeek 获得 150 亿美元融资</strong></td>
+<td align="left">中国阵营在全球前沿模型赛道直接对抗 OpenAI/Anthropic，资本热度峰值，标志 AI 地缘竞争进入白热化阶段。</td>
+</tr>
+<tr>
+<td align="left"><strong>10月24日</strong></td>
+<td align="left"><strong>瑞典政府办公室宣布禁用 ChatGPT 和 Claude</strong></td>
+<td align="left">全球范围内首现主动禁止特定生成式 AI 的政府行为，引发对 AI 数据主权、合规性及跨境服务准入的深度讨论。</td>
+</tr>
+<tr>
+<td align="left"><strong>10月29日</strong></td>
+<td align="left"><strong>OpenAI 官方 CLI 工具发布</strong></td>
+<td align="left">在 Hacker News 获得 232 分高热度，展现 AI 能力深度嵌入终端工作流的强烈需求，引发对生态整合的即时争议与关注。</td>
+</tr>
+<tr>
+<td align="left"><strong>10月29日</strong></td>
+<td align="left"><strong>Anthropic 扩大与 GSA 合作</strong></td>
+<td align="left">向联邦/州/地方政府提供 Claude 40% 折扣，约 500 个政府组织在用，周活用户自 2 月增长 8 倍，政府渗透率显著提升。</td>
+</tr>
+<tr>
+<td align="left"><strong>11月1日</strong></td>
+<td align="left"><strong>Anthropic 提交 S-1 招股书 (拟纳斯达克 ANT)</strong></td>
+<td align="left">公司正式进入公开市场融资阶段，承销商高盛/摩根士丹利。此举标志着生成式 AI 公司从私人融资转向资本市场的转折点。</td>
+</tr>
+<tr>
+<td align="left"><strong>11月1日</strong></td>
+<td align="left"><strong>Gemini CLI 发布 v0.67.0-nightly.20261101</strong></td>
+<td align="left">单日 Issue/PR 更新量峰值（50+ Issues, 22 PRs），确立其为本月社区活跃度最高的 CLI 工具，夜间构建模式成为新常态。</td>
+</tr>
+<tr>
+<td align="left"><strong>11月3日</strong></td>
+<td align="left"><strong>Anthropic Q3 财报公布 + SEC 建议阻止 IPO</strong></td>
+<td align="left">营收 170 亿美元，承诺支出 8900 亿美元。内部 AI Token 消耗超员工工资争议再度升级，引发行业对 AI 运营成本可持续性的深度反思。</td>
+</tr>
+<tr>
+<td align="left"><strong>11月3日</strong></td>
+<td align="left"><strong>Claude Opus 5.5 发布</strong></td>
+<td align="left">能绘制建筑设计图纸，多模态设计能力突破，但随后围绕其准确性与合规性的讨论在社区内持续发酵。</td>
+</tr>
+<tr>
+<td align="left"><strong>11月19日</strong></td>
+<td align="left"><strong>Agent Skills 标准化爆发</strong></td>
+<td align="left"><code>cursor/plugins</code> (+314⭐)、<code>google-labs-code/stitch-skills</code> (+365⭐)、<code>NVIDIA/SkillEvaluator</code> (+312⭐) 同日登上 Trending 前列，<code>google-research/paper-orchestra</code> (+1,524⭐) 成为当日冠军。</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>2. CLI 工具月度进展 — 各工具发展轨迹</h2>
+<h3>2.1 Gemini CLI：激进迭代与稳定性双轨并行</h3>
+<ul>
+<li><strong>版本节奏</strong>：本月发布节奏最激进。从 <code>v0.67.0-nightly</code> 到 <code>v0.69.0</code> 与 <code>v0.70.0-preview.0</code> 仅用 16 天，跨越两个 Minor 版本。</li>
+<li><strong>社区活跃度</strong>：连续三周保持最高活跃度。11-01 nightly 单日 Issue/PR 更新量最大（50+ Issues），核心修复方向包括工具数过多崩溃、子 Agent 挂起、Wayland 兼容性及配额中断恢复。</li>
+<li><strong>趋势特征</strong>：夜间构建模式成为常态，开发者对 Agent 能力（子 Agent 调度、工具链优化）的迭代需求快于稳定版发布节奏。</li>
+</ul>
+<h3>2.2 Claude Code：企业级合规与配额焦点</h3>
+<ul>
+<li><strong>版本动态</strong>：发布 <code>v2.1.317</code> 与 <code>v2.1.309</code> 系列。本月活跃度高（14 热点 Issues，1 重要 PR），关注点从单纯功能迭代转向<strong>企业级安全合规</strong>与<strong>配额管理</strong>。</li>
+<li><strong>关键痛点</strong>：社区反馈聚焦桌面端 UI 主题定制、VS Code 标签页集成、语音转写及计费配额 Bug。v2.1.317 发布后引入破坏性变更（仅向前兼容），旧版无法读取新版加密导出。</li>
+</ul>
+<h3>2.3 OpenAI Codex：后台基础设施问题频发</h3>
+<ul>
+<li><strong>版本动态</strong>：发布 <code>rust-v0.164.0 / v0.165.0-alpha.1</code>。本月社区数据部分缺失，整体活跃度回落至中等。</li>
+<li><strong>关键痛点</strong>：热点集中在 MCP 进程内存泄漏、后台轮询 Token 浪费、macOS/Windows 跨平台崩溃及多账号切换失败。体现出 OpenAI 在 CLI 基础设施层面的优化空间。</li>
+</ul>
+<h3>2.4 OpenCode：社区驱动的成本治理</h3>
+<ul>
+<li><strong>核心议题</strong>：免费套餐计费危机引发社区大规模讨论。成本与配额透明度成为共性诉求，多个 PR 专注于计费逻辑的透明化与预算上限设置。</li>
+</ul>
+<h3>2.5 Qwen Code：Nightly 节奏与内存优化</h3>
+<ul>
+<li><strong>版本动态</strong>：维持 nightly 频率（<code>v0.26.0-nightly</code>），重点攻克 Daemon 内存泄漏（VS Code 伴侣进程 OOM）及工具输出完整性问题。</li>
+</ul>
+<h3>2.6 其他工具</h3>
+<ul>
+<li><strong>Pi / Copilot CLI / Kimi Code</strong>：活跃度中等偏低，主要集中在跨平台终端适配（Windows/ConPTY/tmux、Linux Wayland）与 IDE 编辑器焦点恢复。</li>
+</ul>
+<hr>
+<h2>3. AI Agent 生态月报 — 生态格局与新兴信号</h2>
+<h3>3.1 生态格局变化：从“单一 Agent”向“可组合技能”转型</h3>
+<ul>
+<li><strong>OpenClaw 状态评估</strong>：本月处于**“高活跃、承压”<strong>状态。11-01 单日 Issues 突破 495 条，PR 500 条，但</strong>无新版本发布**。核心暴露出 Gateway 阻塞、崩溃恢复失败、插件安装失败等 P0/P1 级稳定性问题，交付风险上升。</li>
+<li><strong>同赛道项目</strong>：Hermes Agent 处于回归修复期（v0.22.5 Patch）；NanoClaw/Moltis 维持 Nightly 构建节奏，聚焦调度精度与交付可靠性。</li>
+</ul>
+<h3>3.2 技能标准化：本月最显著的范式转变</h3>
+<ul>
+<li><strong>Trending 榜单现象</strong>：11月19日，<code>cursor/plugins</code>、 <code>google-labs-code/stitch-skills</code>、 <code>NVIDIA/SkillEvaluator</code> 同日登顶，<code>paper-orchestra</code> 获得 +1,524⭐ 的暴涨。这标志着开发者注意力从“如何构建一个完整的 Agent”转向“如何组合和评估具体的 AI 技能”。</li>
+<li><strong>技术含义</strong>：<code>SkillEvaluator</code> 等项目的兴起，意味着行业正试图解决 Agent 可验证性、可组合性的问题。这或将成为下阶段 Agent 生态的基础设施层。</li>
+</ul>
+<h3>3.3 安全与隐私警示</h3>
+<ul>
+<li>OpenClaw 项目在 10-29 周报中因 PII/隐私问题被安全拦截，提醒生态中凭证管理、插件权限控制仍是业界共性难题。</li>
+</ul>
+<hr>
+<h2>4. 技术趋势总结 — 本月最显著的变化</h2>
+<ol>
+<li><strong>Agent Skills 组合化</strong>：不再追求单一超级 Agent，而关注如何通过标准化技能（Skill）快速搭建可靠的工作流。<code>SkillEvaluator</code> 等项目的快速获得点赞验证了这一趋势。</li>
+<li><strong>CLI 成为模型交互的主要入口</strong>：Gemini CLI 的激进夜间迭代节奏，以及 OpenAI/Anthropic 官方 CLI 的频繁发布，表明终端已成为 AI 模型能力的主要展示窗口和使用入口。</li>
+<li><strong>成本可持续性成为技术指标</strong>：Anthropic Q3 财报引发的“Token 消耗超工资”讨论，已渗透至社区工具层面。OpenCode 围绕计费危机的讨论、各 CLI 工具对配额管理的关注，表明<strong>成本优化不再仅是运营层面的问题，正成为核心功能需求</strong>。</li>
+<li><strong>跨平台兼容性仍是拦路虎</strong>：Wayland 支持、Windows UI 卡顿、Linux 沙箱 DNS 等问题在周报中反复出现，表明生产级部署的工程化门槛仍然较高。</li>
+</ol>
+<hr>
+<h2>5. 社区生态健康度 — 月度活跃度对比与评估</h2>
+<table>
+<thead>
+<tr>
+<th align="left">项目</th>
+<th align="left">月度活跃度评级</th>
+<th align="left">关键数据点</th>
+<th align="left">状态说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Gemini CLI</strong></td>
+<td align="left">⭐⭐⭐⭐⭐ (最高)</td>
+<td align="left">夜间版本 Issue 突破 50+/日；v0.69.0/0.70.0 同日出现</td>
+<td align="left"><strong>技术活跃领袖</strong>：迭代极快，但需关注夜间版本的稳定性风险。</td>
+</tr>
+<tr>
+<td align="left"><strong>OpenClaw</strong></td>
+<td align="left">⭐⭐⭐ (中高)</td>
+<td align="left">单日 Issues 超 495；PR 500 待合并；无新版本发布</td>
+<td align="left"><strong>高活跬、承压</strong>：开发者热度高，但交付风险与稳定性问题并存。</td>
+</tr>
+<tr>
+<td align="left"><strong>Claude Code</strong></td>
+<td align="left">⭐⭐⭐⭐ (高)</td>
+<td align="left">14 热点 Issues；企业级合规与配额关注度升级</td>
+<td align="left"><strong>企业稳健型</strong>：功能迭代与生态健康平衡良好，聚焦大客户需求。</td>
+</tr>
+<tr>
+<td align="left"><strong>OpenCode</strong></td>
+<td align="left">⭐⭐⭐ (中)</td>
+<td align="left">围绕计费/配额的社区大规模讨论</td>
+<td align="left"><strong>讨论驱动型</strong>：社区关注度高，但实际代码贡献与版本发布节点相对滞后。</td>
+</tr>
+<tr>
+<td align="left"><strong>OpenAI Codex</strong></td>
+<td align="left">⭐⭐ (中低)</td>
+<td align="left">数据缺失较多；内存泄漏、MCP 问题活跃</td>
+<td align="left"><strong>基础设施修复期</strong>：活跃度受限于后台基础设施的优化进度。</td>
+</tr>
+</tbody></table>
+<p><strong>健康度结论</strong>：本月整体生态呈现“活跃度高，但交付稳定性分化明显”的特征。Gemini CLI 与 Claude Code 作为头部工具，展现出强大的迭代能力和社区粘性；而 OpenClaw 等基础设施项目则因 Bug 修复滞后而处于承压状态。技能标准化 (<code>SkillEvaluator</code>) 的兴起为生态健康注入了新的活力点。</p>
+<hr>
+<h2>6. 官方动态回顾 — Anthropic 与 OpenAI 战略意义分析</h2>
+<h3>6.1 Anthropic：从闭园走向资本市场的转型</h3>
+<ul>
+<li><strong>S-1 上市</strong>：本月最大的战略里程碑。拟在纳斯达克上市（代码 <code>ANT</code>）标志着公司不再仅仅依赖风险投资，而是进入公开资本市场的验证期。市场将更加关注其“8900亿美元支出承诺”的兑现情况。</li>
+<li><strong>政府渗透</strong>：与 GSA 的 40% 折扣合作，配合约 500 个政府组织的使用，展现了 Anthropic 在安全合规和政府市场的深耕能力。这或将成为其他厂商效仿的标杆。</li>
+<li><strong>财务争议</strong>：Q3 营收 170 亿美元与内部 Token 消耗超工资的争议形成鲜明对比。SEC 建议阻止 IPO 的消息，虽然是短期利空，但从长远看，暴露了生成式 AI 公司在成本可持续性上的底层焦虑，可能会促使行业在模型效率和 Token 成本控制上加大研发投入。</li>
+</ul>
+<h3>6.2 OpenAI：工具化战略的直接回应</h3>
+<ul>
+<li><strong>官方 CLI 发布</strong>：在 10 月 29 日发布官方 CLI，可以看作是对社区工具（如 Codex, Gemini CLI）的直接补充与规范化。这标志着 OpenAI 正试图从“模型提供商”转向“平台提供商”，深度嵌入开发者的日常工作流。</li>
+<li><strong>生态定位</strong>：Forward Deployed Engineering 等举措的提及，表明 OpenAI 正加强与企业客户的深度绑定，通过工具链的完善来锁定用户粘性。</li>
+</ul>
+<hr>
+<h2>7. 下月展望 — 12月值得关注的方向与潜在事件</h2>
+<p>基于本月趋势，预判 12 月可能出现或值得关注的方向：</p>
+<ol>
+<li><p><strong>Anthropic IPO 后续进展</strong>：</p>
+<ul>
+<li>虽被 SEC 建议阻止，但 S-1 文件的提交已打开上市大门。关注公司是如何调整融资计划、如何应对资本市场对 AI 成本可持续性的审视。是否会出现递减融资或直接转向私有化策略？</li>
+</ul>
+</li>
+<li><p><strong>Agent Skills 标准化的深化</strong>：</p>
+<ul>
+<li>受 <code>SkillEvaluator</code> 等项目影响，预计将有更多开源项目开始暴露“技能”接口。关注如何将碎片化的模型能力通过标准化技能进行组合，这将是 Agent 从实验走向生产的关键路径。</li>
+</ul>
+</li>
+<li><p><strong>CLI 工具的稳定化</strong>：</p>
+<ul>
+<li>Gemini CLI 等工具的夜间迭代节奏可能会在 12 月得到一定程度的平衡，或者推出更具鲁棒性的 LTS（长期支持）稳定版。各工具在“激进功能迭代”与“生产环境稳定性”之间寻找平衡点将成为社区热议话题。</li>
+</ul>
+</li>
+<li><p><strong>成本与效率工具的涌现</strong>：</p>
+<ul>
+<li>受 Anthropic 财务争议持续发酵的影响，预计将有更多开源工具围绕 <strong>Token 计费透明度</strong>、<strong>配额管理</strong>、<strong>上下文压缩</strong> 等功能展开竞争。开发者将越来越倾向于那些能直接帮助降低运营成本的工具。</li>
+</ul>
+</li>
+<li><p><strong>OpenClaw 与同赛道项目的 Bug 修复节奏</strong>：</p>
+<ul>
+<li>OpenClaw 当前处于“高活跬、承压”状态。关注其是否能在 12 月发布关键的修复版本，以及其他项目（如 Hermes Agent）是否能继续保持健康的 Nightly 节奏而不积压大量 P0/P1 问题。</li>
+</ul>
+</li>
+</ol>
+<hr>
+<p><em>报告结束。</em></p>
+<hr>
+<p><em>本日报由 <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Tools Monthly Digest 2026-12-02</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-02/ai-monthly-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-02/ai-monthly-en</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI Tools Ecosystem Monthly Report 2026-11 Sources: 3 weekly reports | Generated: 2026-12-01 18:37 UTC AI Tools Ecosystem Monthly Report – November 2026 (Week 49)Prepared by: Technical Analyst – AI Open‑SourceCoverage window: 2026‑10‑26 → 2026‑11‑19 (four discrete snapshots: 10‑29, 11‑01, 11‑03, 11‑19).Report generated: 2026‑11‑30 09:14 UTC ⚠️ Data‑boundary disclaimer (see Section 0) – the following points must be read before interpreting conclusions: “Window ≠ Week” – W49 corresponds to 11‑30 → ...</description>
+      <content:encoded><![CDATA[<h1>AI Tools Ecosystem Monthly Report 2026-11</h1>
+<blockquote>
+<p>Sources: 3 weekly reports | Generated: 2026-12-01 18:37 UTC</p>
+</blockquote>
+<hr>
+<p><strong>AI Tools Ecosystem Monthly Report – November 2026 (Week 49)</strong><br><em>Prepared by: Technical Analyst – AI Open‑Source</em><br><em>Coverage window:</em> <strong>2026‑10‑26 → 2026‑11‑19</strong> (four discrete snapshots: 10‑29, 11‑01, 11‑03, 11‑19).<br><em>Report generated:</em> 2026‑11‑30 09:14 UTC  </p>
+<blockquote>
+<p><strong>⚠️ Data‑boundary disclaimer</strong> (see Section 0) – the following points must be read before interpreting conclusions:  </p>
+<ol>
+<li><strong>“Window ≠ Week”</strong> – <em>W49</em> corresponds to 11‑30 → 12‑06, but we only have data for 10‑29, 11‑01, 11‑03, 11‑19. The report treats the available snapshots as a composite and does <strong>not</strong> infer values for the missing 11‑04 → 11‑18 gap (≈15 days).  </li>
+<li><strong>Sampling gaps</strong> – Several weekly trend‑day reports failed to generate (e.g., 11‑01 &amp; 11‑03 AI‑open‑source trend, 11‑19 Codex/OpenCode/Qwen summaries). All quantitative comparisons rely on “summary‑extractable values,” not full‑repo data.  </li>
+<li><strong>Security‑intercept</strong> – OpenClaw’s 10‑29 deep report was blocked (<code>User Safety: unsafe</code> / <code>PII/Privacy</code>). Its project‑level details are therefore unavailable; our assessment rests on the surrounding days’ data.</li>
+</ol>
+</blockquote>
+<hr>
+<h2>0. Quick Reference Table – Key Dates &amp; Events (Nov 2026)</h2>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+<th>Tool / Project</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>2026‑11‑01</strong></td>
+<td>Anthropic files S‑1 (NASDAQ ANT) – underwriters: Goldman Sachs, Morgan Stanley; expands GSA 40 % discount; launches OpenAI official CLI tool (Hacker News 232 pts, 109 comments).</td>
+<td>Anthropic, OpenAI</td>
+<td>IPO push, public‑market entry, CLI visibility.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑01</strong></td>
+<td>Gemini CLI nightly <strong>v0.67.0‑nightly.20261101</strong> released – 50+ issues, 22 PRs, focus on tool‑overload crashes, sub‑agent hang, Wayland, quota interruptions.</td>
+<td>Gemini CLI</td>
+<td>Highest community churn; nightly cadence accelerates.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑03</strong></td>
+<td>Anthropic Q3 revenue <strong>$17 B</strong>, internal AI‑token consumption <strong>&gt; employee salaries</strong>; SEC suggests <strong>blocking IPO</strong>.</td>
+<td>Anthropic</td>
+<td>Cost‑sustainability crisis; market skepticism.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑03</strong></td>
+<td><strong>Claude Opus 5.5</strong> announced (architectural drawing, design breakthrough).</td>
+<td>Claude Opus</td>
+<td>New design‑skill module.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑03</strong></td>
+<td><strong>OpenClaw v2026.10.10</strong> released (PostgreSQL export encrypted, credential stripping). Simultaneous <strong>P0/P1 bug burst</strong> (doctor mode stuck, host integrity check fail, session checkpoint loss).</td>
+<td>OpenClaw</td>
+<td>Major delivery risk; security hardening vs. stability trade‑off.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑03</strong></td>
+<td><strong>OpenClaw candidate 2026.11.5</strong> blocked by #200606 (plugin‑migration conflict, verification failure) – <strong>second block</strong> in same cycle.</td>
+<td>OpenClaw</td>
+<td>Indicates systemic CI/CD or dependency‑pipeline fragility.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑05‑11‑18</strong> <em>(missing)</em></td>
+<td>No data – see Gap Note 1.</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑19</strong></td>
+<td><strong>Gemini CLI</strong> releases <strong>v0.69.0</strong> &amp; <strong>v0.70.0‑preview.0</strong> (only 16 days after nightly v0.67.0).</td>
+<td>Gemini CLI</td>
+<td>Aggressive release cadence; minor‑version churn.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑19</strong></td>
+<td><strong>Agent Skills standardisation wave</strong> – <code>cursor/plugins</code> (+314★), <code>google‑labs‑code/stitch‑skills</code> (+365★), <code>NVIDIA/SkillEvaluator</code> (+312★); <strong>google‑research/paper‑orchestra</strong> crowns Trending champion (+1,524★).</td>
+<td>Various skill packs</td>
+<td>Emergence of a “standardised skill taxonomy”.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑19</strong></td>
+<td><strong>DeepSeek $15 B</strong> funding round announced – direct challenge to OpenAI/Anthropic.</td>
+<td>DeepSeek</td>
+<td>Capital infusion reshapes China‑centric AI race.</td>
+</tr>
+<tr>
+<td><strong>2026‑11‑19</strong></td>
+<td><strong>SEC recommendation to block Anthropic IPO</strong> persists; HN debate on EU/US bans of ChatGPT &amp; Claude.</td>
+<td>Anthropic, regulators</td>
+<td>Regulatory pressure intensifies.</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>1. Month’s Top Stories (Chronological)</h2>
+<ol>
+<li><strong>Nov 1 – Anthropic S‑1 filing &amp; IPO plan</strong> – Public offering (ANT) with Goldman Sachs &amp; Morgan Stanley; 40 % discount deal with GSA; OpenAI CLI debut.  </li>
+<li><strong>Nov 1 – OpenAI official CLI tool launch</strong> – Rust‑based, 232 pts on Hacker News, 109 comments; marks demand for end‑to‑end AI CLI integration.  </li>
+<li><strong>Nov 3 – Anthropic Q3 revenue $17 B &amp; token‑cost crisis</strong> – Internal AI tokens exceed employee salaries; SEC flags IPO block.  </li>
+<li><strong>Nov 3 – Claude Opus 5.5 release</strong> – New architectural‑drawing capability sparks developer enthusiasm.  </li>
+<li><strong>Nov 3 – OpenClaw v2026.10.10</strong> – Enhanced PostgreSQL backup security (credential stripping) but <strong>P0/P1 bugs explode</strong> (doctor mode, host integrity, checkpoint loss).  </li>
+<li><strong>Nov 3 – OpenClaw candidate 2026.11.5 blocked</strong> – First block in current cycle; hints at deeper CI/CD or dependency issues.  </li>
+<li><strong>Nov 19 – Gemini CLI aggressive releases</strong> – v0.69.0 &amp; v0.70.0‑preview.0 appear within two weeks of nightly v0.67.0; rapid minor‑version churn.  </li>
+<li><strong>Nov 19 – Agent Skills standardisation</strong> – Three trending skill packs dominate Trending lists; “paper‑orchestra” becomes top‑ranked.  </li>
+<li><strong>Nov 19 – DeepSeek $15 B raise</strong> – Direct challenger to OpenAI/Anthropic; signals rising Chinese AI capital.  </li>
+<li><strong>Nov 19 – Regulatory bans discussion</strong> – Sweden’s ban on ChatGPT/Claude fuels global data‑sovereignty debate (HN 315 pts/118 comments).</li>
+</ol>
+<p><em>(Note: Items 4–6 occurred on the same day; ordering reflects logical flow.)</em></p>
+<hr>
+<h2>2. CLI Tools Monthly Progress – Trajectory &amp; Community Growth</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Latest Release (date)</th>
+<th>Primary Focus / Fixes</th>
+<th>Community Metrics (Issues/PRs)</th>
+<th>Activity Level</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Claude Code</strong></td>
+<td><strong>v2.1.317</strong> (released 11‑01)</td>
+<td>Enterprise compliance, Vibe physics, science modules, protein design.</td>
+<td>14 hot issues, 1 important PR.</td>
+<td>High (steady)</td>
+</tr>
+<tr>
+<td><strong>Gemini CLI</strong></td>
+<td><strong>v0.67.0‑nightly</strong> (11‑01) → <strong>v0.69.0 / v0.70.0‑preview</strong> (11‑19)</td>
+<td>Model‑loading stability, tool‑overload crashes, sub‑agent hang, Wayland, quota interruptions.</td>
+<td>50+ issues, 22 PRs/day (nightly).</td>
+<td>Very High (aggressive nightly builds)</td>
+</tr>
+<tr>
+<td><strong>OpenAI Codex</strong></td>
+<td><strong>rust‑v0.164.0 / v0.165.0‑alpha.1</strong> (11‑01)</td>
+<td>MCP memory leak, token‑waste, macOS/Windows crashes, multi‑account switch.</td>
+<td>Medium activity; data partially missing.</td>
+<td>Moderate → Declining</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>Free‑tier billing crisis (11‑01)</td>
+<td>Transparency of quotas, cost‑share.</td>
+<td>Active PRs; community demand for clear pricing.</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td><strong>DeepSeek TUI</strong></td>
+<td>Continued nightly builds (no major release noted)</td>
+<td>Rendering fixes, cross‑platform adapt.</td>
+<td>Moderate.</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td><strong>Pi / Copilot CLI / Kimi Code / Qwen Code</strong></td>
+<td>Nightly cycles (e.g., Qwen v0.26.0‑nightly)</td>
+<td>Daemon memory leak (VS Code OOM), tool‑output integrity.</td>
+<td>Low‑Medium.</td>
+<td>Low‑Medium</td>
+</tr>
+<tr>
+<td><strong>Qwen Code</strong></td>
+<td><strong>v0.26.0‑nightly</strong> (active)</td>
+<td>Daemon OOM, output completeness.</td>
+<td>Medium.</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td><strong>Kimi Code</strong></td>
+<td>Nightly (v0.x)</td>
+<td>Scheduling precision, delivery reliability.</td>
+<td>Low.</td>
+<td>Low</td>
+</tr>
+</tbody></table>
+<p><strong>Overall trajectory:</strong>  </p>
+<ul>
+<li><strong>Mature platforms</strong> (Claude Code, OpenAI Codex) remain stable but face memory‑leak and token‑waste issues.  </li>
+<li><strong>Aggressive iterators</strong> (Gemini CLI) dominate community chatter, pushing nightly releases every few days.  </li>
+<li><strong>Lightweight / safety‑first</strong> tools (Pi, Kimi, Qwen) struggle with cross‑platform compatibility and memory management.  </li>
+<li><strong>Token‑cost awareness</strong> is becoming a common pain point across multiple CLIs.</li>
+</ul>
+<hr>
+<h2>3. AI Agent Ecosystem Monthly Review</h2>
+<h3>Landscape Shifts</h3>
+<ul>
+<li><strong>Dominance of OpenClaw</strong>: Released v2026.10.10 with security hardening, yet <strong>P0/P1 bugs</strong> (doctor mode, host integrity, checkpoint loss) create a “high‑activity, pressured” state. No new version since 11‑01; health score = <strong>High activity, high risk</strong>.</li>
+<li><strong>Hermes Agent</strong>: High activity but currently <strong>blocked at the Gateway</strong> (recovery failures, crash loops). Positioned as a “counter‑measure” to OpenClaw’s instability.</li>
+<li><strong>NanoClaw, Moltis, CoPaw, NanoBot/PicoClaw/IronClaw</strong>: Mid‑to‑low activity, focused on nightly builds, scheduling accuracy, UI/media fixes, or preparation for v2.3.0.</li>
+<li><strong>Emerging “Skill Taxonomy”</strong>: Trending skills (cursor/plugins, stitch‑skills, SkillEvaluator, paper‑orchestra) suggest a</li>
+</ul>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
     <item>
       <title>AI 工具生态周报 2026-11-30</title>
       <link>https://duanyytop.github.io/agents-radar/#2026-11-30/ai-weekly</link>
@@ -12662,1922 +13081,6 @@
 
 <details>
 <summary><strong>DeepSeek TUI</strong> — <a href="https://github.com/Hmbown/DeepSeek-TUI">Hmbown/DeepSeek-TUI</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<hr>
-<p><em>本日报由 <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI Tools Digest 2026-11-01</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-01/ai-cli-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-01/ai-cli-en</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI Tools Community Digest 2026-11-01 Generated: 2026-11-01 03:19 UTC | Tools covered: 9 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code DeepSeek TUI Claude Code Skills Cross-Tool Comparison Cross-Tool AI CLI Ecosystem Comparison Report Date: 2026-11-01 | Tools Analyzed: 9 (4 with full data, 2 failed, 1 inactive) 1. Ecosystem Overview The AI CLI tools landscape is characterized by rapid iteration on core reliability rather than new feature launches. ...</description>
-      <content:encoded><![CDATA[<h1>AI CLI Tools Community Digest 2026-11-01</h1>
-<blockquote>
-<p>Generated: 2026-11-01 03:19 UTC | Tools covered: 9</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/Hmbown/DeepSeek-TUI">DeepSeek TUI</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>Cross-Tool Comparison</h2>
-<h1>Cross-Tool AI CLI Ecosystem Comparison Report</h1>
-<p><strong>Date:</strong> 2026-11-01 | <strong>Tools Analyzed:</strong> 9 (4 with full data, 2 failed, 1 inactive)</p>
-<hr>
-<h2>1. Ecosystem Overview</h2>
-<p>The AI CLI tools landscape is characterized by <strong>rapid iteration on core reliability</strong> rather than new feature launches. All active tools report zero releases in the last 24 hours, with development velocity focused on fixing critical regressions: connector/authentication failures (Claude Code, Codex), CI pipeline instability (Qwen Code), Windows TUI crashes (Pi, DeepSeek TUI), and memory/process leaks (Codex, DeepSeek TUI). A clear maturation pattern emerges—communities are prioritizing <strong>enterprise-grade stability</strong> (multi-account support, granular connector control, token transparency) over raw capability expansion. The ecosystem is splitting into two tiers: <strong>cloud-integrated assistants</strong> (Claude Code, Codex, Qwen Code) battling platform-specific integration bugs, and <strong>local-first TUIs</strong> (Pi, DeepSeek TUI, OpenCode) wrestling with terminal rendering, cross-platform compatibility, and runtime architecture refactors.</p>
-<hr>
-<h2>2. Activity Comparison</h2>
-<table>
-<thead>
-<tr>
-<th>Tool</th>
-<th>Hot Issues</th>
-<th>Key PRs</th>
-<th>Release Status</th>
-<th>Data Quality</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Claude Code</strong></td>
-<td>10</td>
-<td>3</td>
-<td>No release (baseline stable)</td>
-<td>✅ Full</td>
-</tr>
-<tr>
-<td><strong>OpenAI Codex</strong></td>
-<td>10</td>
-<td>0</td>
-<td>No release</td>
-<td>✅ Full</td>
-</tr>
-<tr>
-<td><strong>Gemini CLI</strong></td>
-<td>—</td>
-<td>—</td>
-<td>—</td>
-<td>❌ Failed</td>
-</tr>
-<tr>
-<td><strong>GitHub Copilot CLI</strong></td>
-<td>—</td>
-<td>—</td>
-<td>—</td>
-<td>❌ Failed</td>
-</tr>
-<tr>
-<td><strong>Kimi Code CLI</strong></td>
-<td>0</td>
-<td>0</td>
-<td>No activity</td>
-<td>✅ Confirmed inactive</td>
-</tr>
-<tr>
-<td><strong>OpenCode</strong></td>
-<td>Multiple (v2 migration)</td>
-<td>3 (stacked)</td>
-<td>No release</td>
-<td>✅ Partial</td>
-</tr>
-<tr>
-<td><strong>Pi</strong></td>
-<td>10</td>
-<td>10</td>
-<td>No release (v1.4.0 stable)</td>
-<td>✅ Full</td>
-</tr>
-<tr>
-<td><strong>Qwen Code</strong></td>
-<td>10</td>
-<td>10</td>
-<td>No release (nightly failed)</td>
-<td>✅ Full</td>
-</tr>
-<tr>
-<td><strong>DeepSeek TUI</strong></td>
-<td>10</td>
-<td>10</td>
-<td>No release</td>
-<td>✅ Full</td>
-</tr>
-</tbody></table>
-<p><strong>Note:</strong> Issue/PR counts reflect <em>today&#39;s digest highlights only</em>, not total backlog. Qwen Code, Pi, and DeepSeek TUI show highest PR throughput (10 each), indicating active refactoring cycles.</p>
-<hr>
-<h2>3. Shared Feature Directions</h2>
-<table>
-<thead>
-<tr>
-<th>Requirement</th>
-<th>Tools Affected</th>
-<th>Specific Needs</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Multi-account / Identity Isolation</strong></td>
-<td>Codex (#20500, 118👍), Claude Code (implied by connector mgmt), Qwen Code (OAuth token locks)</td>
-<td>Distinct, simultaneous auth contexts per project/session; enterprise SSO support</td>
-</tr>
-<tr>
-<td><strong>Granular Connector/Plugin Control</strong></td>
-<td>Claude Code (#106481, #106460), Codex (MCP server leakage #30408), Qwen Code (MCP duplicate tools #15741)</td>
-<td>Per-project enable/disable; prevent silent activation; resource cleanup on context switch</td>
-</tr>
-<tr>
-<td><strong>Token/Usage Transparency</strong></td>
-<td>Claude Code (#103437, #106025), Codex (#13733, #56618), Qwen Code (CI token burn)</td>
-<td>Real-time per-agent/per-step consumption; predictive limits; cost attribution</td>
-</tr>
-<tr>
-<td><strong>Windows TUI/Terminal Stability</strong></td>
-<td>Pi (7/10 issues), DeepSeek TUI (compilation + rendering), OpenCode (SSE4.2 crashes), Codex (BitLocker sandbox)</td>
-<td>ConPTY/mintty/WezTerm color/query handling; SSE4.2 fallback; BitLocker-aware sandboxes</td>
-</tr>
-<tr>
-<td><strong>Session/Context Continuity</strong></td>
-<td>Claude Code (#96422, #106460), Qwen Code (#12511, #15562), DeepSeek TUI (#7172, #7178), Pi (#10789)</td>
-<td>Persistent instructions across compaction; workspace snapshots; duplicate-message prevention</td>
-</tr>
-<tr>
-<td><strong>Remote/Mobile Parity</strong></td>
-<td>Claude Code (#68252, #96882), Codex (#57721, #20951), Qwen Code (Web Shell mobile UX)</td>
-<td>Unified keybindings; device handoff; browser/terminal access from mobile-initiated sessions</td>
-</tr>
-</tbody></table>
-<hr>
-<h2>4. Differentiation Analysis</h2>
-<table>
-<thead>
-<tr>
-<th>Dimension</th>
-<th>Cloud-Integrated Assistants</th>
-<th>Local-First TUIs</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Primary Tools</strong></td>
-<td>Claude Code, OpenAI Codex, Qwen Code</td>
-<td>Pi, DeepSeek TUI, OpenCode</td>
-</tr>
-<tr>
-<td><strong>Target User</strong></td>
-<td>Enterprise teams, cloud-native workflows, multi-repo automation</td>
-<td>Individual devs, offline-first, custom model runners</td>
-</tr>
-<tr>
-<td><strong>Technical Approach</strong></td>
-<td>Managed services + local agent; heavy MCP/connector ecosystem</td>
-<td>Self-contained binaries; Rust/Go TUIs; local model support (Ollama, vLLM)</td>
-</tr>
-<tr>
-<td><strong>Key Differentiator</strong></td>
-<td><strong>Ecosystem integrations</strong> (GitHub, Vercel, Linear, Gmail)</td>
-<td><strong>Terminal fidelity</strong> (true TUI, keybinding depth, rendering control)</td>
-</tr>
-<tr>
-<td><strong>Current Bottleneck</strong></td>
-<td>Connector/auth reliability; token cost predictability</td>
-<td>Cross-terminal rendering; compilation stability; Windows support</td>
-</tr>
-<tr>
-<td><strong>Architecture Trend</strong></td>
-<td>Multi-agent orchestration; cloud-session credits</td>
-<td>Crate decomposition (DeepSeek EPIC-005); scheduled job frameworks (OpenCode)</td>
-</tr>
-</tbody></table>
-<p><strong>Notable Outliers:</strong></p>
-<ul>
-<li><strong>OpenCode</strong> bridges both: local-first architecture but with cloud scheduling/background jobs.</li>
-<li><strong>Qwen Code</strong> uniquely invests in <strong>Web Shell</strong> (browser-based TUI) + desktop hybrid, targeting mobile/compact UX.</li>
-<li><strong>Pi</strong> focuses on <strong>coding-agent</strong> workflow (Git package management, session persistence) over chat.</li>
-</ul>
-<hr>
-<h2>5. Community Momentum &amp; Maturity</h2>
-<table>
-<thead>
-<tr>
-<th>Tier</th>
-<th>Tools</th>
-<th>Signals</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>High Momentum / Rapid Iteration</strong></td>
-<td><strong>Qwen Code</strong>, <strong>DeepSeek TUI</strong>, <strong>Pi</strong></td>
-<td>10+ PRs/day; structural refactors (crate decomposition, scheduling architecture, TUI rendering pipeline); active CI hardening</td>
-</tr>
-<tr>
-<td><strong>High Maturity / Stabilization Phase</strong></td>
-<td><strong>Claude Code</strong>, <strong>OpenAI Codex</strong></td>
-<td>Fewer PRs but high-impact fixes (pattern-sweep, edit-verifier); issue volume reflects production scale (5× usage spike, 9GB MCP leaks); enterprise pain points dominate</td>
-</tr>
-<tr>
-<td><strong>Early / Niche</strong></td>
-<td><strong>OpenCode</strong></td>
-<td>Stacked PRs for scheduling; v2 desktop migration indicates major version pivot</td>
-</tr>
-<tr>
-<td><strong>Inactive / Data Gaps</strong></td>
-<td><strong>Kimi Code</strong>, <strong>Gemini CLI</strong>, <strong>Copilot CLI</strong></td>
-<td>No digest data; Kimi confirmed zero activity</td>
-</tr>
-</tbody></table>
-<p><strong>Maturity Indicators:</strong></p>
-<ul>
-<li><strong>Claude Code/Codex:</strong> Issues reference &quot;Ultra plan,&quot; &quot;business accounts,&quot; &quot;cloud-session credits&quot; → production billing integration.</li>
-<li><strong>Qwen Code:</strong> Managed-agent gate, Harness draining, runner pools → CI/CD infrastructure at scale.</li>
-<li><strong>Pi/DeepSeek TUI:</strong> Compiler errors, OSC sequence handling, crate splits → pre-1.0 architectural churn.</li>
-</ul>
-<hr>
-<h2>6. Trend Signals for Technical Decision-Makers</h2>
-<table>
-<thead>
-<tr>
-<th>Trend</th>
-<th>Evidence</th>
-<th>Strategic Implication</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Connector/MCP Ecosystem Fragmentation</strong></td>
-<td>Claude Code (Vercel/Linear/Supabase/Gmail), Codex (MCP server leak), Qwen Code (MCP duplicate tools)</td>
-<td><strong>Standardize on MCP 2.0+</strong>; expect vendor-specific extensions. Build abstraction layers if multi-tool strategy.</td>
-</tr>
-<tr>
-<td><strong>Token Cost as Primary UX Metric</strong></td>
-<td>5× spike (Claude), polling waste (Codex), 98% limit consumption (Claude)</td>
-<td><strong>Demand per-step token accounting</strong> in procurement; negotiate enterprise metering APIs.</td>
-</tr>
-<tr>
-<td><strong>Windows is the New Linux for AI CLIs</strong></td>
-<td>70% of Pi issues, Codex BitLocker/launch crashes, OpenCode SSE4.2, DeepSeek compilation</td>
-<td><strong>Validate Windows CI pipelines first</strong>; allocate 30%+ QA budget to ConPTY/terminal matrix.</td>
-</tr>
-<tr>
-<td><strong>Local-First TUIs Converging on Rust</strong></td>
-<td>Pi, DeepSeek TUI, OpenCode all Rust-based; crate decomposition pattern</td>
-<td><strong>Rust TUI skill set</strong> becoming strategic; evaluate <code>ratatui</code>/<code>crossterm</code>/<code>gpui</code> stacks.</td>
-</tr>
-<tr>
-<td><strong>Session Persistence &gt; Chat History</strong></td>
-<td>All tools: compaction losses, duplicate messages, workspace snapshots</td>
-<td><strong>Invest in session serialization standards</strong> (JSONL, SQLite); avoid vendor lock-in on context format.</td>
-</tr>
-<tr>
-<td><strong>Mobile/Remote as Table Stakes</strong></td>
-<td>Claude Remote Control, Codex mobile chats, Qwen Web Shell touch fixes</td>
-<td><strong>Require mobile companion app</strong> or web-shell parity in vendor evaluations.</td>
-</tr>
-</tbody></table>
-<hr>
-<h2>Recommendation Summary</h2>
-<table>
-<thead>
-<tr>
-<th>Decision Context</th>
-<th>Recommended Focus</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Enterprise Rollout (2026 H2)</strong></td>
-<td><strong>Claude Code</strong> or <strong>Codex</strong> — despite current bugs, they have billing/SSO/connector maturity. Prioritize vendors with dedicated enterprise support channels.</td>
-</tr>
-<tr>
-<td><strong>Air-Gapped / Offline Development</strong></td>
-<td><strong>Pi</strong> or <strong>DeepSeek TUI</strong> — local model support, no cloud deps. Accept Windows rough edges; contribute fixes upstream.</td>
-</tr>
-<tr>
-<td><strong>Custom Automation Platform</strong></td>
-<td><strong>OpenCode</strong> (scheduling architecture) or <strong>Qwen Code</strong> (managed-agent + Web Shell) — evaluate API stability before building on top.</td>
-</tr>
-<tr>
-<td><strong>Cost Optimization</strong></td>
-<td>Implement <strong>independent token metering</strong> (all tools show vendor reporting gaps); use <code>pattern-sweep</code> (Claude) / diff-based polling (Codex) patterns internally.</td>
-</tr>
-</tbody></table>
-<p><strong>Bottom Line:</strong> The ecosystem is <strong>consolidating around reliability primitives</strong> (connectors, tokens, sessions, Windows). Tools that solve these <em>boring</em> problems first will win enterprise adoption. For developers: <strong>contribute to MCP/terminal standards</strong> — the leverage is higher than building yet another wrapper.</p>
-<hr>
-<h2>Per-Tool Reports</h2>
-<details>
-<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
-
-<h2>Claude Code Skills Highlights</h2>
-<blockquote>
-<p>Source: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
-</blockquote>
-<h1>Claude Code Skills Community Highlights Report</h1>
-<p><em>Data as of 2026-11-01 | Source: github.com/anthropics/skills</em></p>
-<hr>
-<h2>1. Top Skills Ranking — Most-Discussed PRs</h2>
-<table>
-<thead>
-<tr>
-<th>Rank</th>
-<th>Skill / PR</th>
-<th>Functionality</th>
-<th>Discussion Highlights</th>
-<th>Status</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>1</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/1742">mcp-builder fix #1742</a></strong></td>
-<td>MCP ≥2.0 compatibility: fixes <code>streamable_http_client</code> import rename &amp; custom headers via <code>create_mcp_http_client</code></td>
-<td>Addresses breaking change in MCP 2.0; critical for all MCP server builders</td>
-<td><strong>Open</strong> (active, updated 2026-10-08)</td>
-</tr>
-<tr>
-<td>2</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/1298">skill-creator isolation #1298</a></strong></td>
-<td>Fixes trigger eval false negatives: per-worker probe contention, Windows <code>select()</code> failures, runtime error handling</td>
-<td>Core tooling reliability; impacts every skill author&#39;s evaluation pipeline</td>
-<td><strong>Open</strong> (updated 2026-09-16)</td>
-</tr>
-<tr>
-<td>3</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/1245">notion-spec-to-implementation #1245</a></strong></td>
-<td>Transforms Notion spec pages into implementable tasks with acceptance criteria &amp; progress tracking</td>
-<td>New skill category: spec→code planning; high enterprise interest</td>
-<td><strong>Open</strong> (updated 2026-10-15)</td>
-</tr>
-<tr>
-<td>4</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/1771">proofcore-contract-auditor #1771</a></strong></td>
-<td>Automated Solidity/Rust static analysis + cryptographic audit proofs anchored on TON blockchain</td>
-<td>Web3/security niche; novel &quot;proof-on-chain&quot; pattern</td>
-<td><strong>Open</strong> (updated 2026-09-16)</td>
-</tr>
-<tr>
-<td>5</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/1703">md2video-audio #1703</a></strong></td>
-<td>Zero-cost Markdown→MP4 with Marp slides + realistic TTS voiceovers</td>
-<td>Content creator workflow; extends skills into multimedia generation</td>
-<td><strong>Open</strong> (updated 2026-09-15)</td>
-</tr>
-<tr>
-<td>6</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/1980">webapp-testing security #1980</a></strong></td>
-<td>Removes <code>shell=True</code> command injection risk (CWE-78) in <code>with_server.py</code></td>
-<td>Security hardening; referenced in supply-chain discussions</td>
-<td><strong>Open</strong> (updated 2026-10-25)</td>
-</tr>
-<tr>
-<td>7</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/1792">docx LibreOffice timeout #1792</a></strong></td>
-<td>Proper error reporting on <code>soffice</code> timeout + verifies revision marks actually removed</td>
-<td>Fixes silent data corruption in document processing</td>
-<td><strong>Open</strong> (updated 2026-09-25)</td>
-</tr>
-<tr>
-<td>8</td>
-<td><strong><a href="https://github.com/anthropics/skills/pull/525">pyxel retro-game #525</a></strong></td>
-<td>Pyxel framework skill: create, debug, verify retro games with headless frame inspection</td>
-<td>Long-running (since Mar); community-driven game dev niche</td>
-<td><strong>Open</strong> (updated 2026-10-23)</td>
-</tr>
-</tbody></table>
-<blockquote>
-<p><strong>Note:</strong> PR comment counts show as &quot;undefined&quot; in source data; ranking uses recency, cross-references in issues, and ecosystem impact as proxies.</p>
-</blockquote>
-<hr>
-<h2>2. Community Demand Trends — From Issues</h2>
-<table>
-<thead>
-<tr>
-<th>Trend</th>
-<th>Evidence (Top Issues)</th>
-<th>Demand Signal</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Trust &amp; Namespace Security</strong></td>
-<td><a href="https://github.com/anthropics/skills/issues/492">#492</a> (46 comments, 👍3): Community skills masquerading as official <code>anthropic/</code> namespace</td>
-<td><strong>Critical</strong> — users granting elevated perms to unverified skills</td>
-</tr>
-<tr>
-<td><strong>Org-Wide Skill Sharing</strong></td>
-<td><a href="https://github.com/anthropics/skills/issues/228">#228</a> (17 comments, 👍8): No native sharing; manual file transfer via Slack/Teams</td>
-<td><strong>High</strong> — enterprise adoption blocker</td>
-</tr>
-<tr>
-<td><strong>Evaluation Pipeline Reliability</strong></td>
-<td><a href="https://github.com/anthropics/skills/issues/556">#556</a> (13 comments, 👍7): <code>run_eval.py</code> triggers skills at <strong>0% rate</strong> via <code>claude -p</code></td>
-<td><strong>High</strong> — skill authors cannot validate their work</td>
-</tr>
-<tr>
-<td><strong>Symbolic/Compact Memory</strong></td>
-<td><a href="https://github.com/anthropics/skills/issues/1329">#1329</a> (10 comments): Proposal for <code>compact-memory</code> skill using symbolic notation</td>
-<td><strong>Emerging</strong> — long-running agent context management</td>
-</tr>
-<tr>
-<td><strong>Reasoning Quality Gates</strong></td>
-<td><a href="https://github.com/anthropics/skills/issues/1385">#1385</a> (7 comments, 👍1): 3-gate pipeline (Calibration → Adversarial Review → Verification)</td>
-<td><strong>Emerging</strong> — structured output quality assurance</td>
-</tr>
-<tr>
-<td><strong>Agent Governance/Safety</strong></td>
-<td><a href="https://github.com/anthropics/skills/issues/412">#412</a> (6 comments): Policy enforcement, threat detection, audit trails for agent systems</td>
-<td><strong>Emerging</strong> — safety-first agent orchestration</td>
-</tr>
-<tr>
-<td><strong>Duplicate Skill Pollution</strong></td>
-<td><a href="https://github.com/anthropics/skills/issues/189">#189</a> (6 comments, 👍9): <code>document-skills</code> + <code>example-skills</code> install identical content</td>
-<td><strong>Operational</strong> — context window bloat</td>
-</tr>
-</tbody></table>
-<hr>
-<h2>3. High-Potential Pending Skills (Active PRs Likely to Land)</h2>
-<table>
-<thead>
-<tr>
-<th>PR</th>
-<th>Skill</th>
-<th>Why It&#39;s Close</th>
-<th>Blockers</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><a href="https://github.com/anthropics/skills/pull/1742">#1742</a></td>
-<td><strong>mcp-builder MCP 2.0 compat</strong></td>
-<td>Fixes documented breaking change; referenced in #1668</td>
-<td>Needs maintainer review on header API</td>
-</tr>
-<tr>
-<td><a href="https://github.com/anthropics/skills/pull/1298">#1298</a></td>
-<td><strong>skill-creator eval isolation</strong></td>
-<td>Core tooling; fixes Windows CI failures</td>
-<td>Windows test infrastructure</td>
-</tr>
-<tr>
-<td><a href="https://github.com/anthropics/skills/pull/1980">#1980</a></td>
-<td><strong>webapp-testing shell injection fix</strong></td>
-<td>Security patch (CWE-78); straightforward refactor</td>
-<td>Test coverage for command chains</td>
-</tr>
-<tr>
-<td><a href="https://github.com/anthropics/skills/pull/1792">#1792</a></td>
-<td><strong>docx timeout verification</strong></td>
-<td>Prevents silent corruption; clear success criteria</td>
-<td>LibreOffice version matrix testing</td>
-</tr>
-<tr>
-<td><a href="https://github.com/anthropics/skills/pull/1997">#1997</a></td>
-<td><strong>skill-creator YAML frontmatter parser</strong></td>
-<td>Fixes eval/description metadata drift</td>
-<td>Edge-case quote/escape handling</td>
-</tr>
-<tr>
-<td><a href="https://github.com/anthropics/skills/pull/1977">#1977</a></td>
-<td><strong>algorithmic-art wrapAround() fix</strong></td>
-<td>One-line modulo fix; closes #1897</td>
-<td>None — trivial</td>
-</tr>
-<tr>
-<td><a href="https://github.com/anthropics/skills/pull/1976">#1976</a></td>
-<td><strong>webapp-testing element discovery</strong></td>
-<td>Corrects <code>textarea</code>/<code>select</code> reporting; closes #1891</td>
-<td>None — trivial</td>
-</tr>
-<tr>
-<td><a href="https://github.com/anthropics/skills/pull/1975">#1975</a></td>
-<td><strong>pptx thumbnail --cols validation</strong></td>
-<td>Early argparse validation; closes #1809</td>
-<td>None — trivial</td>
-</tr>
-</tbody></table>
-<hr>
-<h2>4. Skills Ecosystem Insight</h2>
-<blockquote>
-<p><strong>The community&#39;s most concentrated demand is trustworthy, shareable, and verifiable skill distribution — not new capabilities.</strong><br>Security (namespace spoofing), sharing (org-wide library), and evaluation reliability (0% trigger rate) dominate discussion, revealing that <strong>adoption friction and safety</strong> are the primary bottlenecks, not feature gaps.</p>
-</blockquote>
-<hr>
-<p><em>Report generated from anthropics/skills PR/Issue data (2026-11-01 snapshot). All links point to live GitHub items.</em></p>
-<hr>
-<h1>Claude Code Community Digest - 2026-11-01</h1>
-<h2>Today&#39;s Highlights</h2>
-<p>The Claude Code community is currently focused on critical integration stability and performance issues. The GitHub Connector bugs (#32479, #71542) remain top priorities, with users reporting that connectors are either unrecognized or cannot access repository content despite successful linking. Additionally, a significant usage consumption spike (5x increase since mid-October 2026) has been identified, requiring immediate attention from the product team. Recent pull requests have introduced a pattern-sweep command for batch bug fixes and an edit-verifier plugin to improve post-edit reliability.</p>
-<h2>Releases</h2>
-<p>No new versions were released in the last 24 hours. The latest stable release remains the current baseline, with ongoing work on feature enhancements and bug fixes.</p>
-<h2>Hot Issues</h2>
-<ol>
-<li><p><strong>[#32479] GitHub Connector Not Recognized</strong> - The GitHub Connector is connected in Claude Desktop but the system fails to recognize it, preventing integration with external repositories. This is a critical blocker for workflow automation. <a href="https://github.com/anthropics/claude-code/issues/32479">View Issue</a></p>
-</li>
-<li><p><strong>[#71542] GitHub Connector Access Regression</strong> - Despite successful linking, Claude cannot access content from any repository (public or private), representing a regression in content retrieval. This affects all users and requires urgent investigation. <a href="https://github.com/anthropics/claude-code/issues/71542">View Issue</a></p>
-</li>
-<li><p><strong>[#103437] Usage Consumption Spike</strong> - Sudden 5x increase in Claude Code usage consumption since mid-October 2026, with accounts approaching weekly limits rapidly. This impacts cost management and requires optimization of resource allocation. <a href="https://github.com/anthropics/claude-code/issues/103437">View Issue</a></p>
-</li>
-<li><p><strong>[#96882] Desktop Keyboard Shortcuts</strong> - Request for IDE-style customizable keybindings in the desktop app to improve workflow efficiency. Currently, only a fixed set of shortcuts exists for voice input, leaving common actions like model selection unkeyed. <a href="https://github.com/anthropics/claude-code/issues/96882">View Issue</a></p>
-</li>
-<li><p><strong>[#106025] Token Visibility Limits</strong> - Multi-agent workflows are consuming 98% of the weekly token limit without proper signal, indicating inefficient context management. This affects cost and performance in large-scale multi-agent setups. <a href="https://github.com/anthropics/claude-code/issues/106025">View Issue</a></p>
-</li>
-<li><p><strong>[#68252] Remote Control Slash Commands</strong> - Remote Control (<code>/rc</code>) commands are intermittently routing as plain text messages instead of executing, breaking session automation. This impacts remote control functionality across mobile and desktop apps. <a href="https://github.com/anthropics/claude-code/issues/68252">View Issue</a></p>
-</li>
-<li><p><strong>[#106460] Ultra Plan Context Loss</strong> - Ultra plan sessions are losing context and ignoring CLAUDE.md instructions, causing silent failures in multi-agent workflows. This undermines the reliability of high-tier plans. <a href="https://github.com/anthropics/claude-code/issues/106460">View Issue</a></p>
-</li>
-<li><p><strong>[#104832] Routine vs Cloud-Session Credit</strong> - Routines are being created instead of using cloud-session credits when attempting to run tasks on bonus credits, leading to incorrect cost tracking. <a href="https://github.com/anthropics/claude-code/issues/104832">View Issue</a></p>
-</li>
-<li><p><strong>[#96422] Custom Instructions Lost</strong> - During context compaction, project and memory instructions are not re-loaded, causing the model to continue from lossy summaries and ignore safety rules. <a href="https://github.com/anthropics/claude-code/issues/96422">View Issue</a></p>
-</li>
-<li><p><strong>[#106481] Project Disable Connectors</strong> - The <code>disableClaudeAiConnectors</code> setting in project <code>.claude/settings.json</code> is being ignored, allowing connectors (Vercel, Linear, Supabase, Gmail) to remain active despite explicit disabling. <a href="https://github.com/anthropics/claude-code/issues/106481">View Issue</a></p>
-</li>
-</ol>
-<h2>Key PR Progress</h2>
-<ol>
-<li><p><strong>[#32756] pattern-sweep Command</strong> - Adds a <code>/pattern-sweep</code> slash command that searches the codebase for similar bug patterns, enabling batch fixes across multiple instances. <a href="https://github.com/anthropics/claude-code/pr/#32756">View PR</a></p>
-</li>
-<li><p><strong>[#32755] Edit-Verifier Plugin</strong> - Introduces a post-edit verification plugin that checks if edits were actually applied, preventing silent failures when text modifications are not detected. <a href="https://github.com/anthropics/claude-code/pr/#32755">View PR</a></p>
-</li>
-<li><p><strong>[#32751] Hookify Rules Fix</strong> - Corrects the mapping of stop/prompt events in hookify rules, ensuring <code>event: stop</code> and <code>event: prompt</code> are properly handled instead of defaulting to <code>field=&#39;content&#39;</code>. <a href="https://github.com/anthropics/claude-code/pr/#32751">View PR</a></p>
-</li>
-</ol>
-<h2>Feature Request Trends</h2>
-<p>The community is showing strong interest in several key areas:</p>
-<ul>
-<li><strong>Desktop Keyboard Shortcuts</strong>: Multiple requests for IDE-style, customizable keybindings in the desktop app to replace mouse-dependent actions for common operations like model selection and effort level changes.</li>
-<li><strong>Remote Control Parity</strong>: Consistent requests to align Remote Control functionality with Codex &quot;Control this Mac,&quot; including unified host views, device-to-device control, and handoff capabilities.</li>
-<li><strong>Project-Level Connector Management</strong>: Users want granular control over which connectors (Vercel, Linear, Supabase, Gmail) are active per project, with the ability to disable them without affecting the entire account.</li>
-<li><strong>Multi-Agent Workflow Optimization</strong>: Requests for better context management, including per-subagent token visibility, step/context limits, and improved session state tracking to prevent silent failures.</li>
-<li><strong>Session Management Improvements</strong>: Enhancements to status line visibility on Windows, session file naming collision prevention, and clearer cost/usage reporting for cloud-session credits.</li>
-</ul>
-<h2>Developer Pain Points</h2>
-<p>Recurring frustrations from the issue tracker include:</p>
-<ul>
-<li><strong>GitHub Connector Integration</strong>: Inconsistent recognition and access to external repositories, causing workflow breakage and manual intervention.</li>
-<li><strong>Usage/Consumption Transparency</strong>: Lack of clear visibility into resource consumption, especially in multi-agent workflows where context limits are not properly enforced.</li>
-<li><strong>Session State Visibility</strong>: Windows users struggle with session status (working/waiting/done) and session file collisions, leading to confusion about active work.</li>
-<li><strong>Remote Control Reliability</strong>: Slash commands in Remote Control are sometimes routed as plain text, breaking automation and requiring manual workarounds.</li>
-<li><strong>Plugin/Integration Stability</strong>: Issues with plugin injection (connectors not disabling), keyboard shortcut consistency, and TUI visual artifacts in integrated terminals.</li>
-<li><strong>Cost Management</strong>: Unclear tracking of cloud-session credits versus routine creation, leading to unexpected charges and confusion about plan limits.</li>
-</ul>
-<p>This digest captures the most critical issues and progress for the Claude Code community as of 2026-11-01.</p>
-</details>
-
-<details>
-<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
-
-<p><strong>OpenAI Codex Community Digest – 2026‑11‑01</strong></p>
-<hr>
-<h3>1. Today’s Highlights</h3>
-<ul>
-<li>The MCP server leak (#30408) remains the most active bug, with 68 comments and a growing consensus that per‑thread processes must be cleaned up to prevent runaway memory usage.  </li>
-<li>A macOS launch regression (#56647) surfaced a “AcceptsMouseMovedEvents” TypeError, affecting all users on the latest app build (26.1021.31345).  </li>
-<li>Business‑account login failures on macOS (#58631) were reported just today, indicating a regression in authentication handling for enterprise users.</li>
-</ul>
-<hr>
-<h3>2. Releases</h3>
-<p><em>No new releases were published in the last 24 hours.</em></p>
-<hr>
-<h3>3. Hot Issues (10 noteworthy)</h3>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Title (link)</th>
-<th>Why it matters</th>
-<th>Community reaction</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>#30408</strong></td>
-<td><strong>[OPEN] MCP server processes leak</strong> – per‑thread processes never cleaned up (9 GB RSS)</td>
-<td>Leaking global MCP processes can exhaust memory on long‑running sessions, especially on macOS/Apple Silicon.</td>
-<td>68 comments, 23 👍 – high urgency, many work‑arounds discussed.</td>
-</tr>
-<tr>
-<td><strong>#13733</strong></td>
-<td><strong>[OPEN] Background process polling wastes tokens</strong> – each <code>status</code> check re‑sends full conversation history</td>
-<td>Polling during builds/tests inflates token consumption dramatically, hurting cost‑sensitive users.</td>
-<td>46 comments, 47 👍 – strong community frustration, suggestions for smarter diffing.</td>
-</tr>
-<tr>
-<td><strong>#20500</strong></td>
-<td><strong>[OPEN] Support multiple named accounts per app/connector</strong></td>
-<td>Enables a single Codex session to work with several independent OpenAI accounts while preserving privacy boundaries.</td>
-<td>32 comments, 118 👍 – the most‑liked request, indicating high demand for multi‑account workflows.</td>
-</tr>
-<tr>
-<td><strong>#50915</strong></td>
-<td><strong>[OPEN] MXC fails on Windows when unrelated BitLocker volume is locked</strong></td>
-<td>A locked BitLocker drive triggers sandbox initialization errors even though the workspace is on a different drive.</td>
-<td>26 comments, 9 👍 – reproducible on multiple Windows 11 machines, blockers for Windows users.</td>
-</tr>
-<tr>
-<td><strong>#56647</strong></td>
-<td><strong>[OPEN] macOS “A JavaScript error occurred … setAcceptsMouseMovedEvents TypeError”</strong></td>
-<td>Prevents the app from launching on macOS 15.8.1, affecting all users of build 26.1021.31345.</td>
-<td>14 comments, 1 👍 – quick rise after the latest release, indicating a regression.</td>
-</tr>
-<tr>
-<td><strong>#24847</strong></td>
-<td><strong>[OPEN] Windows Browser Use blocks <code>file://</code> file‑backed previews</strong></td>
-<td>In‑app browser rejects valid file URLs despite documentation saying they’re supported, breaking preview features.</td>
-<td>13 comments, 10 👍 – users report broken previews, request for policy relaxation.</td>
-</tr>
-<tr>
-<td><strong>#57721</strong></td>
-<td><strong>[OPEN] Mobile‑created remote chats cannot access Mac browser</strong></td>
-<td>New chats started from the Android app are unable to load the connected Mac browser until a desktop message is sent.</td>
-<td>12 comments, 0 👍 – confusion about session initialization across devices.</td>
-</tr>
-<tr>
-<td><strong>#58551</strong></td>
-<td><strong>[OPEN] Update check redirects to missing Sparkle appcast (404)</strong></td>
-<td>The built‑in update checker fails, causing users to see a 404 page and potentially miss patches.</td>
-<td>10 comments, 2 👍 – low‑severity but noticeable for compliance.</td>
-</tr>
-<tr>
-<td><strong>#56941</strong></td>
-<td><strong>[OPEN] System‑wide UI lag after Computer Use</strong></td>
-<td>After a <code>Computer Use</code> session the Windows GUI becomes sluggish; killing only <code>codex-computer-use.exe</code> resolves it instantly.</td>
-<td>10 comments, 0 👍 – high impact on user experience, many work‑arounds discussed.</td>
-</tr>
-<tr>
-<td><strong>#58197</strong></td>
-<td><strong>[OPEN] openai‑developers 1.3.13 MCP fails with HTTP 403</strong> – eager promo MCP servers per thread</td>
-<td>A curated remote MCP plugin starts promotional servers for every thread, causing permission errors and unnecessary load.</td>
-<td>2 comments, 0 👍 – recent, low‑traffic but signals a design issue.</td>
-</tr>
-</tbody></table>
-<hr>
-<h3>4. Key PR Progress</h3>
-<p><em>No pull requests were updated in the last 24 hours.</em></p>
-<hr>
-<h3>5. Feature Request Trends</h3>
-<ul>
-<li><strong>Multi‑account support</strong> – Issue #20500 (118 👍) shows a clear need for distinct, isolated accounts within a single Codex session.  </li>
-<li><strong>VS Code integration</strong> – Issue #20951 requests opening Codex sessions as native editor tabs, mirroring the Claude Code experience.  </li>
-<li><strong>Richer TUI capabilities</strong> – Issue #14630 (closed) asked for native voice transcription in the TUI, highlighting demand for higher‑quality dictation.  </li>
-<li><strong>Sandbox &amp; permission hygiene</strong> – Multiple issues (#50915, #24847, #57651) point to fragile sandbox handling on Windows/macOS and the need for more robust constraint validation.  </li>
-<li><strong>Token efficiency</strong> – Issues #13733 and #56618 reveal concerns about unnecessary token burn from polling and rapid usage depletion, suggesting smarter diffing and usage tracking.</li>
-</ul>
-<hr>
-<h3>6. Developer Pain Points</h3>
-<ul>
-<li><strong>MCP server leakage</strong> (#30408) – long‑running threads accumulate orphaned processes, leading to memory bloat.  </li>
-<li><strong>Background polling waste</strong> (#13733) – each status check re‑transmits full history, inflating token usage and cost.  </li>
-<li><strong>Auth &amp; account handling</strong> – Business‑account failures (#58631) and missing support for multiple named accounts (#20500) hinder enterprise adoption.  </li>
-<li><strong>Platform‑specific regressions</strong> – macOS launch crash (#56647) and Windows BitLocker sandbox errors (#50915) break core workflows on major OSes.  </li>
-<li><strong>UI/UX stalls</strong> – UI lag after <code>Computer Use</code> (#56941) and browser preview blocks (#24847) degrade productivity.  </li>
-<li><strong>Token consumption spikes</strong> – rapid depletion of the 5‑hour allowance (#56618) and retroactive token count drops (#58542) cause surprise usage limits.  </li>
-<li><strong>Permission loops &amp; re‑auth</strong> – repeated authorization requests for already‑approved actions (#48998, #58257) stall progress and frustrate users.</li>
-</ul>
-<p><em>All links point to the respective GitHub issue pages for deeper context.</em></p>
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
-
-<p>⚠️ Summary generation failed.</p>
-</details>
-
-<details>
-<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
-
-<p>No activity in the last 24 hours.</p>
-</details>
-
-<details>
-<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
-
-
-
-<h1>OpenCode Community Digest — November 1, 2026</h1>
-<p>Today, the OpenCode community is focused on troubleshooting a wave of v2 desktop migration bugs—such as SSE4.2 startup crashes, orphaned sessions, and free-tier quota anomalies—while contributors push major structural improvements. Key updates include a robust suite of scheduled background job features, deep refactoring of the AI request transport layer, and enhanced MCP TLS security settings.</p>
-<hr>
-<h2>1. Today&#39;s Highlights</h2>
-<ul>
-<li><strong>No new releases</strong> were published in the last 24 hours, but development velocity remains extremely high.</li>
-<li><strong>Major scheduling architecture landed:</strong> Kitlangton (@kitlangton) merged a suite of stacked PRs (#60985, #60986, #60984) that upgrades</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
-
-<h1>Pi Community Digest - 2026-11-01</h1>
-<h2>1. Today&#39;s Highlights</h2>
-<p>Windows remains the primary focus for Pi stability improvements, with multiple open issues addressing TUI input handling, color query leakage, and conhost crashes. A critical Windows-specific issue (#9583) regarding loader line drift in main-screen mode was recently reported, while several PRs aim to stabilize the Windows terminal experience. The community is also actively working on documentation improvements for Windows-specific limitations and a new GUI feature request.</p>
-<h2>2. Releases</h2>
-<p>No new versions were released in the last 24 hours. The latest stable version remains at 1.4.0 (as referenced in recent issues).</p>
-<h2>3. Hot Issues</h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Title</th>
-<th>Status</th>
-<th>Why It Matters</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>#7547</td>
-<td>How do you use Pi on Windows?</td>
-<td>OPEN</td>
-<td>Central question about Windows adoption and usage guidance; affects many developers trying to run Pi on Windows.</td>
-</tr>
-<tr>
-<td>#10256</td>
-<td>Terminal color query replies leak into prompt</td>
-<td>OPEN</td>
-<td>Affects all Windows terminals (mintty, ConPTY) by injecting OSC color responses into the prompt, degrading user experience.</td>
-</tr>
-<tr>
-<td>#10758</td>
-<td>Changing Git package pinned SHA doesn&#39;t update on startup</td>
-<td>OPEN</td>
-<td>Critical for Git workflows; users manually pin SHAs in settings but see stale checkouts on next launch.</td>
-</tr>
-<tr>
-<td>#9262</td>
-<td>find tool glob patterns with Windows separators</td>
-<td>OPEN</td>
-<td>File search functionality breaks silently when using Windows path separators (e.g., <code>src\**\*.ts</code>), leading to false negatives.</td>
-</tr>
-<tr>
-<td>#11021</td>
-<td>ChatGPT sign-in context window mismatch</td>
-<td>OPEN</td>
-<td>Pi reports 272K context for GPT-6.1-Sol while the live model catalog advertises 500K, creating a smaller effective budget.</td>
-</tr>
-<tr>
-<td>#10717</td>
-<td>Terminal query response fragments leak to editor</td>
-<td>OPEN</td>
-<td>Windows + WezTerm exhibits intermittent input injection, where terminal responses appear as keystrokes in the editor.</td>
-</tr>
-<tr>
-<td>#10742</td>
-<td>Delayed OSC color-query replies leak to input</td>
-<td>CLOSED</td>
-<td>Related to #10717; delayed color replies were treated as Ctrl+G, opening the external editor unexpectedly.</td>
-</tr>
-<tr>
-<td>#10362</td>
-<td>mintty OSC 4 replies leak to input</td>
-<td>CLOSED</td>
-<td>Another manifestation of the same color-query handling issue in mintty on Windows.</td>
-</tr>
-<tr>
-<td>#9583</td>
-<td>Loader line paint drift on Windows</td>
-<td>OPEN</td>
-<td>The main-screen loader/spinner occasionally jumps to the top of the screen, causing misalignment in regular TUI mode.</td>
-</tr>
-<tr>
-<td>#11613</td>
-<td>Bash tool reports timeout for exited commands</td>
-<td>OPEN</td>
-<td>When a command exits with a real code but its pipe remains busy, the tool incorrectly reports a timeout.</td>
-</tr>
-</tbody></table>
-<h2>4. Key PR Progress</h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Title</th>
-<th>Status</th>
-<th>Impact</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>#11642</td>
-<td>fix(tui): keep late and header-less color replies out of the prompt</td>
-<td>OPEN</td>
-<td>Directly addresses #10256, #10362, #10742, #10717, #10970; improves Windows TUI color handling.</td>
-</tr>
-<tr>
-<td>#11648</td>
-<td>fix(coding-agent): keep updating git packages when git clean fails</td>
-<td>CLOSED</td>
-<td>Resolves #11597; fixes <code>git clean -fdx</code> failures on Windows when extensions are loaded.</td>
-</tr>
-<tr>
-<td>#11644</td>
-<td>docs(coding-agent): document Windows terminal and conhost limitations</td>
-<td>CLOSED</td>
-<td>Improves knowledge base with tables for tmux 3.6 color leaks and conhost issues.</td>
-</tr>
-<tr>
-<td>#11647</td>
-<td>docs(coding-agent): list external limitations as known issues</td>
-<td>OPEN</td>
-<td>Restructures external limitations documentation (tmux, Windows guides) with remedies.</td>
-</tr>
-<tr>
-<td>#11645</td>
-<td>docs(coding-agent): note tmux 3.6 color reply leak</td>
-<td>CLOSED</td>
-<td>Adds troubleshooting section to tmux guide for palette queries.</td>
-</tr>
-<tr>
-<td>#11638</td>
-<td>fix(ai): declare tools at top level for custom openai baseUrl</td>
-<td>CLOSED</td>
-<td>Fixes #11637; ensures tool support assumptions survive baseUrl overrides.</td>
-</tr>
-<tr>
-<td>#10789</td>
-<td>feat(session): coalesce session-JSONL write syscalls</td>
-<td>CLOSED</td>
-<td>Optimizes session persistence by batching writes instead of per-entry writes.</td>
-</tr>
-<tr>
-<td>#11651</td>
-<td>fix(pi config): ignore custom tui.select keybindings</td>
-<td>CLOSED</td>
-<td>Fixes #11651; <code>pi config</code> now respects <code>tui.select.*</code> keybindings.</td>
-</tr>
-<tr>
-<td>#11653</td>
-<td>Pi Code Deserves a GUI</td>
-<td>OPEN</td>
-<td>Community-driven feature request for a graphical interface to switch between backends (Ollama, LM S...).</td>
-</tr>
-<tr>
-<td>#11652</td>
-<td>expose non-persisting prompt preparation API</td>
-<td>CLOSED</td>
-<td>Adds a public API for candidate model admission without persisting state.</td>
-</tr>
-</tbody></table>
-<h2>5. Feature Request Trends</h2>
-<p>The most frequent feature requests center on <strong>Windows stability and integration</strong>:</p>
-<ul>
-<li><strong>TUI improvements</strong>: Multiple issues (#7547, #10256, #10717, #9583) highlight persistent Windows TUI problems including input handling, color rendering, and conhost crashes. PR #11642 directly targets these.</li>
-<li><strong>Git workflow</strong>: Issues #10758 and #11597 indicate pain points with Git package management and <code>git clean</code> failures on Windows, prompting PR #11648 to fix the update mechanism.</li>
-<li><strong>Documentation</strong>: Several PRs (#11644, #11647, #11645) focus on documenting Windows-specific limitations (tmux 3.6, conhost, color leaks), suggesting a gap in comprehensive Windows guidance.</li>
-<li><strong>GUI</strong>: #11653 is the only new feature request, advocating for a graphical interface to manage backend switching.</li>
-</ul>
-<h2>6. Developer Pain Points</h2>
-<ol>
-<li><strong>Windows TUI instability</strong>: Input line redraws, color query leakage, and conhost crashes are recurring issues that affect daily usage.</li>
-<li><strong>Git integration friction</strong>: Pinned SHA updates not reflecting on startup and <code>git clean</code> failures on Windows create workflow disruptions.</li>
-<li><strong>Terminal integration</strong>: OSC color query handling and timeout issues in bash tools cause unexpected behavior in Windows environments.</li>
-<li><strong>Documentation gaps</strong>: Windows-specific limitations (tmux, conhost, terminal modes) are not well-documented, leading to confusion.</li>
-<li><strong>Performance</strong>: Session JSONL write overhead (#10789) and package resolution during reload (#11649) impact responsiveness.</li>
-</ol>
-<hr>
-<p><em>Generated for the Pi community on 2026-11-01 based on github.com/badlogic/pi-mono data.</em></p>
-</details>
-
-<details>
-<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
-
-<h1>Qwen Code Community Digest — 2026-11-01</h1>
-<h2>1. Today&#39;s Highlights</h2>
-<p>The project is heavily focused on CI stability and managed-agent reliability, with multiple critical pipeline failures blocking merges (managed-agent gate, E2E tests, SDK Java). A security advisory surfaced for bundled <code>fast-uri 3.1.0</code> via <code>@modelcontextprotocol/client</code>. Meanwhile, the Web Shell and desktop UX continue rapid iteration with quote-to-composer, activity views, and catalog persistence.</p>
-<hr>
-<h2>2. Releases</h2>
-<p><strong>No new releases in the last 24 hours.</strong> The nightly <code>v0.26.4-nightly.20261031.06c1f98971</code> failed during integration tests (<a href="https://github.com/QwenLM/qwen-code/issues/16031">#16031</a>).</p>
-<hr>
-<h2>3. Hot Issues (Top 10 by Impact &amp; Discussion)</h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Issue</th>
-<th>Why It Matters</th>
-<th>Community Signal</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/14724">#14724</a></td>
-<td><strong>Managed Agent gate: no test identified</strong> (105 comments)</td>
-<td>Core CI gate failing repeatedly; blocks all main-branch merges. Highest comment volume indicates deep investigation.</td>
-<td>🔥 105 comments — active triage by <code>qwen-code-dev-bot</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/13078">#13078</a></td>
-<td><strong>Daily dependency CVE audit failed</strong> (37 comments)</td>
-<td>Recurring supply-chain security scan failure; may hide real vulnerabilities if npm audit endpoint is flaky.</td>
-<td>🔁 Persistent since Sep 30; 37 comments</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/15173">#15173</a></td>
-<td><strong>E2E Tests failed: interactive/context-compress-interactive</strong> (24 comments)</td>
-<td>Interactive TUI test flakiness; updated today (Nov 1) — still open.</td>
-<td>🔄 Updated 2026-11-01</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/12714">#12714</a></td>
-<td><strong>Qwen Code CI: no test identified</strong> (18 comments)</td>
-<td>Long-running main-branch CI failure (since Sep 25); suggests systemic test-discovery issue.</td>
-<td>📅 Stale but active</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/14859">#14859</a></td>
-<td><strong>Track runner capacity &amp; independent main validation</strong> (11 comments)</td>
-<td>Infra-level fix: prevent CI contention from masking real failures.</td>
-<td>🛠️ <code>need-discussion</code>, <code>in-progress</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/16005">#16005</a></td>
-<td><strong>Runner <code>ecs-qwen-hz6-18</code> missing Node.js</strong> (5 comments)</td>
-<td>Required <code>Lint &amp; Static</code> check fails on one pool host — false red builds.</td>
-<td>🚨 <code>ready-for-human</code>, <code>P2</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/15919">#15919</a></td>
-<td><strong>Bundled <code>fast-uri 3.1.0</code> (CVE range) via MCP client</strong> (3 comments)</td>
-<td><strong>Security</strong>: transitive dependency in <code>@modelcontextprotocol/client@2.0.0</code> pins vulnerable <code>fast-uri</code>. Not fixed by prior bump.</td>
-<td>🔒 <code>P2</code>, <code>vulnerability</code>, <code>packaging</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/15795">#15795</a></td>
-<td><strong>Managed-agent: draining Harness releases Session → 404 → automation retired</strong> (4 comments)</td>
-<td>Race condition in pool draining logic kills automation permanently.</td>
-<td>🐛 <code>P1</code>, <code>daemon</code>, <code>closed</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/15741">#15741</a></td>
-<td><strong>MCP duplicate tool names discard server + misleading error</strong> (3 comments)</td>
-<td>UX + correctness: entire MCP server ignored; error says &quot;no tools&quot;.</td>
-<td>🐛 <code>P2</code>, <code>mcp</code>, <code>closed</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/issues/16003">#16003</a></td>
-<td><strong>CI runners OOM: RocketMQ broker refuses writes, Java lanes fail</strong> (2 comments)</td>
-<td>Disk exhaustion on multiple runner pools — not code, but infra. Recurred 3+ times.</td>
-<td>💾 <code>P2</code>, <code>area: managed</code></td>
-</tr>
-</tbody></table>
-<hr>
-<h2>4. Key PR Progress (Top 10 by Activity &amp; Scope)</h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>PR</th>
-<th>Summary</th>
-<th>Status</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/16015">#16015</a></td>
-<td><strong>fix(managed-agent): block ledger-less agent gap fills, pin A6 refusal arms</strong></td>
-<td>Hardens recovery matrix for MCP/Hook/child uncertainty; critical for managed-agent correctness.</td>
-<td>🟢 Open, updated Nov 1</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/15060">#15060</a></td>
-<td><strong>refactor(web-shell): share session view reset state</strong></td>
-<td>Consolidates transcript reset logic across session changes &amp; <code>/clear</code>; explicit component contract.</td>
-<td>🟡 <code>autofix/needs-human</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/15274">#15274</a></td>
-<td><strong>fix(ci): preserve Maven suite results across cache write-back failures</strong></td>
-<td>Prevents SDK Java suite status loss on cache failures.</td>
-<td>🟡 <code>autofix/needs-human</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/15286">#15286</a></td>
-<td><strong>fix(ci): isolate sdk-java resolver bookkeeping from host cache</strong></td>
-<td>Avoids mutable inode sharing between job-local Maven repo and host cache.</td>
-<td>🟡 <code>autofix/needs-human</code></td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/16033">#16033</a></td>
-<td><strong>test(ci): harden TUI workspace reconciliation</strong></td>
-<td>Pins exact workspace exclusion sets; adds glob-spelling fixtures (*, ?, []).</td>
-<td>🟢 Open, created Nov 1</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/16032">#16032</a></td>
-<td><strong>fix(sandbox): install <code>fonts-dejavu-core</code> for capture-card legibility</strong></td>
-<td>Fixes rendering in sandboxed E2E capture cards.</td>
-<td>🟢 Open, created Nov 1</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/15852">#15852</a></td>
-<td><strong>ci(release): only file issues on actual failure; reconcile stale ones</strong></td>
-<td>Stops cancelled runs from creating ghost issues; adds auto-close on success.</td>
-<td>🟢 Open</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/15982">#15982</a></td>
-<td><strong>fix(cli): bound <code>/btw</code> answer viewport with scroll</strong></td>
-<td>Long side-answers now scroll (max 50% terminal height); mouse/keyboard navigation.</td>
-<td>🟢 Open</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/15658">#15658</a></td>
-<td><strong>feat(acp): connect durable team reports &amp; session approvals</strong></td>
-<td>Part of 3-PR stack for agent-identity &amp; approval persistence.</td>
-<td>🟢 Open</td>
-</tr>
-<tr>
-<td><a href="https://github.com/QwenLM/qwen-code/pull/14204">#14204</a></td>
-<td><strong>feat(web-shell): quote selected message into composer</strong></td>
-<td>Adds &quot;Quote to composer&quot; to text-selection popover (assistant/user messages).</td>
-<td>🟡 <code>review/self-reported</code></td>
-</tr>
-</tbody></table>
-<hr>
-<h2>5. Feature Request Trends</h2>
-<p>From open issues &amp; PRs, the strongest community pull is toward:</p>
-<ol>
-<li><p><strong>Session &amp; Workspace Continuity</strong>  </p>
-<ul>
-<li>Batch live-state snapshots for multiple workspaces (<a href="https://github.com/QwenLM/qwen-code/issues/12511">#12511</a>)  </li>
-<li>Persisted Web Shell catalogs across desktop restarts (<a href="https://github.com/QwenLM/qwen-code/pull/15562">#15562</a>)  </li>
-<li>Activity view for conversations needing attention (<a href="https://github.com/QwenLM/qwen-code/issues/16020">#16020</a>)</li>
-</ul>
-</li>
-<li><p><strong>Managed-Agent &amp; Automation Hardening</strong>  </p>
-<ul>
-<li>Per-member action-call binding assertions (<a href="https://github.com/QwenLM/qwen-code/issues/15975">#15975</a>)  </li>
-<li>Behavioral unit tests for sibling-approval hooks (<a href="https://github.com/QwenLM/qwen-code/issues/15976">#15976</a>)  </li>
-<li>Disable models.dev catalog refresh via settings (<a href="https://github.com/QwenLM/qwen-code/issues/16006">#16006</a>)</li>
-</ul>
-</li>
-<li><p><strong>Web Shell UX Polish</strong>  </p>
-<ul>
-<li>Quote-to-composer (<a href="https://github.com/QwenLM/qwen-code/pull/14204">#14204</a>)  </li>
-<li>Expanded tool cards with args/results (<a href="https://github.com/QwenLM/qwen-code/pull/15435">#15435</a>)  </li>
-<li>Touch-device composer focus fixes (<a href="https://github.com/QwenLM/qwen-code/issues/15996">#15996</a>)  </li>
-<li>Compact-layout navigation escape hatch (<a href="https://github.com/QwenLM/qwen-code/issues/15646">#15646</a>)</li>
-</ul>
-</li>
-<li><p><strong>CLI &amp; Install Ergonomics</strong>  </p>
-<ul>
-<li>Explicit-version updates without npm registry (<a href="https://github.com/QwenLM/qwen-code/issues/11484">#11484</a>)  </li>
-<li>OAuth token lock safety (<a href="https://github.com/QwenLM/qwen-code/issues/15653">#15653</a>)</li>
-</ul>
-</li>
-</ol>
-<hr>
-<h2>6. Developer Pain Points (Recurring Themes)</h2>
-<table>
-<thead>
-<tr>
-<th>Pain Point</th>
-<th>Evidence</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>CI flakiness &amp; false negatives</strong></td>
-<td>5+ distinct CI failure issues in 24h (managed-agent, E2E, SDK Java, Qwen Code CI, Desktop Checks); runner disk/Node.js missing</td>
-</tr>
-<tr>
-<td><strong>Managed-agent lifecycle races</strong></td>
-<td>Draining Harness releases Session → 404 (<a href="https://github.com/QwenLM/qwen-code/issues/15795">#15795</a>); broker attachment lookup errors (<a href="https://github.com/QwenLM/qwen-code/issues/15972">#15972</a>); peer-controller lock timeout too short (<a href="https://github.com/QwenLM/qwen-code/issues/15991">#15991</a>)</td>
-</tr>
-<tr>
-<td><strong>MCP integration fragility</strong></td>
-<td>Duplicate tool names kill server (<a href="https://github.com/QwenLM/qwen-code/issues/15741">#15741</a>); bundled vulnerable <code>fast-uri</code> (<a href="https://github.com/QwenLM/qwen-code/issues/15919">#15919</a>)</td>
-</tr>
-<tr>
-<td><strong>Web Shell mobile/compact UX gaps</strong></td>
-<td>No back button in Plugins (<a href="https://github.com/QwenLM/qwen-code/issues/15646">#15646</a>); keyboard pops on navigation (<a href="https://github.com/QwenLM/qwen-code/issues/15996">#15996</a>)</td>
-</tr>
-<tr>
-<td><strong>OAuth/token concurrency bugs</strong></td>
-<td>Non-owner <code>SharedTokenManager</code> deletes active refresh lock (<a href="https://github.com/QwenLM/qwen-code/issues/15653">#15653</a>)</td>
-</tr>
-<tr>
-<td><strong>Release automation noise</strong></td>
-<td>Cancelled runs file issues; no auto-reconcile (<a href="https://github.com/QwenLM/qwen-code/pull/15852">#15852</a>)</td>
-</tr>
-</tbody></table>
-<hr>
-<p><em>Digest generated from GitHub data as of 2026-11-01. All links point to live items on <code>github.com/QwenLM/qwen-code</code>.</em></p>
-</details>
-
-<details>
-<summary><strong>DeepSeek TUI</strong> — <a href="https://github.com/Hmbown/DeepSeek-TUI">Hmbown/DeepSeek-TUI</a></summary>
-
-<p><strong>DeepSeek TUI Community Digest – 2026‑11‑01</strong></p>
-<hr>
-<h3>1. Today’s Highlights</h3>
-<ul>
-<li>The <strong>EPIC‑005</strong> decomposition of the <code>Codewhale</code> TUI crate (Issue #5316) is ongoing, aiming to shrink the monolithic crate to ~10 k production lines.  </li>
-<li>A <strong>critical compilation regression</strong> (Issue #7148) caused by a dead <code>ClearCheckpoint</code> variant is blocking all PR merges on <code>main</code>.  </li>
-<li>The <strong>duplicate‑send bug</strong> (Issue #7178) shows a single user message being persisted twice, leading to divergent assistant replies.</li>
-</ul>
-<hr>
-<h3>2. Releases</h3>
-<p><em>No new version releases were published in the last 24 h.</em></p>
-<hr>
-<h3>3. Hot Issues (10 noteworthy)</h3>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Title</th>
-<th>Why it matters</th>
-<th>Community reaction</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>#5316</strong></td>
-<td><strong>EPIC‑005: CodeWhale TUI Crate Decomposition</strong> (OPEN)</td>
-<td>Breaks a &gt;50 k‑line crate into ~10 k‑line modules, improving compile times and maintainability.</td>
-<td>34 comments, active discussion; seen as the next major milestone. <a href="https://github.com/codewhale-hq/Codewhale/issues/5316">https://github.com/codewhale-hq/Codewhale/issues/5316</a></td>
-</tr>
-<tr>
-<td><strong>#7071</strong></td>
-<td><strong>zh‑Hans &amp; non‑English locales: hardcoded English strings</strong> (CLOSED)</td>
-<td>Localization gaps prevent proper UI translation for many languages.</td>
-<td>4 comments; acknowledged as a regression in 0.10.3. <a href="https://github.com/codewhale-hq/Codewhale/issues/7071">https://github.com/codewhale-hq/Codewhale/issues/7071</a></td>
-</tr>
-<tr>
-<td><strong>#6937</strong></td>
-<td><strong>Runtime split RS‑10: move ten leaf modules into <code>codewhale-runtime</code></strong> (CLOSED)</td>
-<td>Improves modularity and enables independent runtime releases.</td>
-<td>2 comments; considered a clean‑up win. <a href="https://github.com/codewhale-hq/Codewhale/issues/6937">https://github.com/codewhale-hq/Codewhale/issues/6937</a></td>
-</tr>
-<tr>
-<td><strong>#7179</strong></td>
-<td><strong>OpenAI‑compatible provider: output budget clamped to 32 K</strong> (OPEN)</td>
-<td>Server supports up to 262 K tokens, but the client caps at 32 K, causing empty terminal stops.</td>
-<td>1 comment; high‑impact for large‑model users. <a href="https://github.com/codewhale-hq/Codewhale/issues/7179">https://github.com/codewhale-hq/Codewhale/issues/7179</a></td>
-</tr>
-<tr>
-<td><strong>#7115</strong></td>
-<td><strong>exec &amp; doctor ignore keyless Ollama adoption, demand DeepSeek key</strong> (CLOSED)</td>
-<td>Forces extra credential handling, breaking the “keyless” workflow for Ollama users.</td>
-<td>1 comment; recognized as a usability regression. <a href="https://github.com/codewhale-hq/Codewhale/issues/7115">https://github.com/codewhale-hq/Codewhale/issues/7115</a></td>
-</tr>
-<tr>
-<td><strong>#7148</strong></td>
-<td><strong><code>main</code> fails to compile – <code>ClearCheckpoint</code> variant never constructed</strong> (OPEN)</td>
-<td>Stops all PR merges; a regression introduced in the latest commit.</td>
-<td>1 comment; urgent blocker for the whole project. <a href="https://github.com/codewhale-hq/Codewhale/issues/7148">https://github.com/codewhale-hq/Codewhale/issues/7148</a></td>
-</tr>
-<tr>
-<td><strong>#7178</strong></td>
-<td><strong>tui: one send answered twice – duplicate persistence</strong> (OPEN)</td>
-<td>Causes the same user message to generate two different assistant replies, breaking conversation consistency.</td>
-<td>0 comments; flagged as a serious correctness issue. <a href="https://github.com/codewhale-hq/Codewhale/issues/7178">https://github.com/codewhale-hq/Codewhale/issues/7178</a></td>
-</tr>
-<tr>
-<td><strong>#7174</strong></td>
-<td><strong>conformance: prompt fixtures fail when optional tools are installed</strong> (OPEN)</td>
-<td>Test reliability suffers on developer machines with extra tooling, hindering CI.</td>
-<td>0 comments; indicates a missing gold‑file for the fixture. <a href="https://github.com/codewhale-hq/Codewhale/issues/7174">https://github.com/codewhale-hq/Codewhale/issues/7174</a></td>
-</tr>
-<tr>
-<td><strong>#7172</strong></td>
-<td><strong>0.10.3: stop re‑sending whole goal snapshot on each continuation</strong> (OPEN)</td>
-<td>Massive JSON payloads bloat logs and waste bandwidth in long‑run goals.</td>
-<td>0 comments; requested for performance &amp; memory efficiency. <a href="https://github.com/codewhale-hq/Codewhale/issues/7172">https://github.com/codewhale-hq/Codewhale/issues/7172</a></td>
-</tr>
-<tr>
-<td><strong>#7124</strong></td>
-<td><strong>vLLM effort values must follow local model template</strong> (CLOSED)</td>
-<td>Normalisation errors cause incorrect “High” effort classification for Qwen3.8 routes.</td>
-<td>1 comment; deemed a minor but reproducible bug. <a href="https://github.com/codewhale-hq/Codewhale/issues/7124">https://github.com/codewhale-hq/Codewhale/issues/7124</a></td>
-</tr>
-</tbody></table>
-<hr>
-<h3>4. Key PR Progress (10 important)</h3>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Title</th>
-<th>What it delivers</th>
-<th>Community reaction</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>#7180</strong></td>
-<td><strong>fix(session): keep history matched when turn metadata differs</strong> (OPEN)</td>
-<td>Aligns session journal comparison to ignore differing <code>&lt;turn_meta&gt;</code> tags, preventing spurious mismatches.</td>
-<td>0 comments; critical for stable chat history. <a href="https://github.com/codewhale-hq/Codewhale/pull/7180">https://github.com/codewhale-hq/Codewhale/pull/7180</a></td>
-</tr>
-<tr>
-<td><strong>#7176</strong></td>
-<td><strong>fix(markdown): keep a keycap in one span through the inline parser</strong> (CLOSED)</td>
-<td>Fixes misplaced table cells for <code>*</code> keycaps, improving markdown rendering.</td>
-<td>0 comments; UI polish. <a href="https://github.com/codewhale-hq/Codewhale/pull/7176">https://github.com/codewhale-hq/Codewhale/pull/7176</a></td>
-</tr>
-<tr>
-<td><strong>#7161</strong></td>
-<td><strong>chore(deps): bump <code>uuid</code> from 1.28.0 → 1.29.0</strong> (OPEN)</td>
-<td>Updates a core identifier crate, bringing in bug‑fixes and new APIs.</td>
-<td>0 comments; routine dependency bump. <a href="https://github.com/codewhale-hq/Codewhale/pull/7161">https://github.com/codewhale-hq/Codewhale/pull/7161</a></td>
-</tr>
-<tr>
-<td><strong>#7163</strong></td>
-<td><strong>chore(deps): bump <code>liblzma</code> from 0.4.8 → 0.4.9</strong> (OPEN)</td>
-<td>Addresses a security/performance fix in the compression library.</td>
-<td>0 comments; maintenance update. <a href="https://github.com/codewhale-hq/Codewhale/pull/7163">https://github.com/codewhale-hq/Codewhale/pull/7163</a></td>
-</tr>
-<tr>
-<td><strong>#7166</strong></td>
-<td><strong>chore(deps): bump <code>toml</code> from 1.1.4+spec‑1.1.0 → 1.1.6+spec‑1.1.0</strong> (OPEN)</td>
-<td>Incorporates recent TOML parser improvements and bug fixes.</td>
-<td>0 comments; dependency hygiene. <a href="https://github.com/codewhale-hq/Codewhale/pull/7166">https://github.com/codewhale-hq/Codewhale/pull/7166</a></td>
-</tr>
-<tr>
-<td><strong>#7165</strong></td>
-<td><strong>chore(deps): bump <code>htmd</code> from 0.5.5 → 0.5.6</strong> (OPEN)</td>
-<td>Preserves line breaks in code‑block spans, enhancing markdown fidelity.</td>
-<td>0 comments; small but useful fix. <a href="https://github.com/codewhale-hq/Codewhale/pull/7165">https://github.com/codewhale-hq/Codewhale/pull/7165</a></td>
-</tr>
-<tr>
-<td><strong>#7177</strong></td>
-<td><strong>fix(goal): route a needed user answer to yield, not blocked</strong> (CLOSED)</td>
-<td>Improves goal‑continuation flow by yielding when a required user response is pending.</td>
-<td>0 comments; enhances usability of goal mode. <a href="https://github.com/codewhale-hq/Codewhale/pull/7177">https://github.com/codewhale-hq/Codewhale/pull/7177</a></td>
-</tr>
-<tr>
-<td><strong>#7173</strong></td>
-<td><strong>feat(tui): let the model read the transcript compaction replaced</strong> (CLOSED)</td>
-<td>Restores read‑only search tools after transcript summarisation, giving the model better context.</td>
-<td>0 comments; valuable for reasoning tasks. <a href="https://github.com/codewhale-hq/Codewhale/pull/7173">https://github.com/codewhale-hq/Codewhale/pull/7173</a></td>
-</tr>
-<tr>
-<td><strong>#7131</strong></td>
-<td><strong>feat(providers): add Opper as a bundled descriptor row</strong> (CLOSED)</td>
-<td>Introduces Opper (EU‑hosted, OpenAI‑compatible gateway) as a first‑class provider option.</td>
-<td>0 comments; expands provider ecosystem. <a href="https://github.com/codewhale-hq/Codewhale/pull/7131">https://github.com/codewhale-hq/Codewhale/pull/7131</a></td>
-</tr>
-<tr>
-<td><strong>#7168</strong></td>
-<td><strong>fix(runtime): keep private state on a filesystem that cannot express ownership</strong> (CLOSED)</td>
-<td>Makes the app work on HarmonyOS <code>hmdfs</code> where traditional ownership checks fail.</td>
-<td>0 comments; broadens platform support. <a href="https://github.com/codewhale-hq/Codewhale/pull/7168">https://github.com/codewhale-hq/Codewhale/pull/7168</a></td>
-</tr>
-</tbody></table>
-<hr>
-<h3>5. Feature Request Trends</h3>
-<ul>
-<li><strong>Provider &amp; key management</strong> – multiple requests (e.g., #7115, #7179, #7131) ask for smoother integration of OpenAI‑compatible providers, keyless OAuth, and bundled provider descriptors (Opper).  </li>
-<li><strong>TUI rendering &amp; consistency</strong> – issues #7176, #7157, #7156, #7171, #7170 focus on precise markdown/emphasis handling, fence rendering, and link target parsing.  </li>
-<li><strong>Conversation &amp; goal state handling</strong> – #7178, #7172, #7175, #7180 target duplicate persistence, goal snapshot bloat, and clearer exit naming in continuation prompts.  </li>
-<li><strong>Runtime &amp; platform compatibility</strong> – #7168, #7148, #6937, #7151 highlight filesystem ownership, compilation regressions, and native HarmonyOS build support.</li>
-</ul>
-<p>Overall, the community is pushing for <strong>more modular, cross‑platform, and provider‑agnostic</strong> tooling while tightening correctness around session/history handling and goal management.</p>
-<hr>
-<h3>6. Developer Pain Points</h3>
-<ul>
-<li><strong>Compilation breakages</strong> (e.g., dead <code>ClearCheckpoint</code> variant) block merges and erode confidence in the main branch.  </li>
-<li><strong>Duplicate persistence bugs</strong> cause divergent assistant replies and obscure logging, making debugging difficult.  </li>
-<li><strong>Hard‑coded strings and locale gaps</strong> hinder internationalisation, especially for non‑English locales.  </li>
-<li><strong>Provider‑specific constraints</strong> (budget clamping, key requirements) create friction for users of custom or keyless inference back‑ends.  </li>
-<li><strong>Large, un‑deduplicated goal snapshots</strong> inflate memory usage and CI times during long‑run operations.  </li>
-<li><strong>Inconsistent markdown/emphasis parsing</strong> leads to visual glitches and lost formatting in user‑facing output.</li>
-</ul>
-<p>Addressing these recurring issues will improve reliability, performance, and the overall developer experience.</p>
-</details>
-
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Agents 生态日报 2026-11-01</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-01/ai-agents</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-01/ai-agents</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <description>OpenClaw 生态日报 2026-11-01 Issues: 495 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-11-01 03:19 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 OpenClaw 项目动态日报 — 2026-11-01 1. 今日速览 今日 OpenClaw 项目活跃度处于高位：过去 24 小时内 Issues 更新 495 条（新增/活跃 392，关闭 103），PR 更新 500 条（待合并 269，已合并/关闭 231），社区参与度强劲。然而，无新版本发布，且当前版本分支暴露出多个 P0/P1 级稳定性问题（Gateway 阻塞、崩溃恢复失败、插件安装失败等），项目健康度处于「高活跃、承压」状态。大量修复 PR 正在推进中，覆盖 UI、渠道、性能与安全等多个维度，但关键 Bug 的 fix 尚未落地，...</description>
-      <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-11-01</h1>
-<blockquote>
-<p>Issues: 495 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-11-01 03:19 UTC</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
-<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
-<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
-<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
-<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
-<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
-<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
-<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
-<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
-<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
-<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
-<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
-<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
-</ul>
-<hr>
-<h2>OpenClaw 项目深度报告</h2>
-<h1>OpenClaw 项目动态日报 — 2026-11-01</h1>
-<hr>
-<h2>1. 今日速览</h2>
-<p>今日 OpenClaw 项目活跃度处于高位：过去 24 小时内 Issues 更新 495 条（新增/活跃 392，关闭 103），PR 更新 500 条（待合并 269，已合并/关闭 231），社区参与度强劲。然而，<strong>无新版本发布</strong>，且当前版本分支暴露出多个 P0/P1 级稳定性问题（Gateway 阻塞、崩溃恢复失败、插件安装失败等），项目健康度处于「高活跃、承压」状态。大量修复 PR 正在推进中，覆盖 UI、渠道、性能与安全等多个维度，但关键 Bug 的 fix 尚未落地，建议维护者优先处理阻塞性缺陷。</p>
-<hr>
-<h2>2. 版本发布</h2>
-<p><strong>无新版本发布。</strong> 最新 Releases 为空，当前无可用的稳定版或测试版更新。</p>
-<hr>
-<h2>3. 项目进展</h2>
-<p>今日 PR 活跃度极高（500 条更新），其中已合并/关闭 231 条。从评论数最多的 30 条 PR 来看，推进方向集中在以下领域：</p>
-<table>
-<thead>
-<tr>
-<th>领域</th>
-<th>代表性 PR</th>
-<th>说明</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>UI/UX 优化</strong></td>
-<td>#189936（窗口 agent selector 性能）、#190027（移动端导航去重）、#172179（侧边栏宽度重置）</td>
-<td>减少冗余渲染、提升交互体验</td>
-</tr>
-<tr>
-<td><strong>渠道修复</strong></td>
-<td>#190018（Discord 编辑消息渲染）、#190028（WhatsApp 多行引用）、#</td>
-<td></td>
-</tr>
-</tbody></table>
-<hr>
-<h2>横向生态对比</h2>
-<p><strong>AI 智能体 &amp; 个人 AI 助手开源生态 – 2026‑11‑01 综合对比分析报告</strong>  </p>
-<hr>
-<h3>1. 生态全景</h3>
-<ul>
-<li>2026 年 11 月的个人 AI 助手生态呈现 <strong>高活跃、分层化</strong> 的特征：少数核心项目（OpenClaw、CoPaw）保持持续、密集的 PR/Issue 交互，而大量边缘项目（IronClaw、TinyClaw、Moltis、ZeptoClaw）则处于低活动或静止状态。  </li>
-<li>多项目共同聚焦 <strong>安全/可靠性</strong>（工具调用校验、WebSocket/HTTP 超时、SSE 缓冲）、 <strong>跨渠道一致性</strong>（Telegram、Feishu、Discord、Signal）以及 <strong>发布/部署自动化</strong>（Windows codown workflow、Release‑CI）。  </li>
-<li>社区规模呈 <strong>长尾分布</strong>：少数项目拥有数百条 Issue/PR，其余项目仅有个位数或零活动，导致整体生态在 <strong>快速迭代</strong> 与 <strong>质量巩固</strong> 两端都有明显分层。</li>
-</ul>
-<hr>
-<h3>2. 各项目活跃度对比</h3>
-<table>
-<thead>
-<tr>
-<th>项目 (GitHub)</th>
-<th>Issues (24 h)</th>
-<th>PRs (24 h)</th>
-<th>Release (new)</th>
-<th>健康度评估</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>OpenClaw</strong> (openclaw/openclaw)</td>
-<td>495 (392 new/active, 103 closed)</td>
-<td>500 (269 waiting, 231 merged/closed)</td>
-<td>0</td>
-<td><strong>高活跃、承压</strong> – 多 P0/P1 稳定性缺陷仍在积压</td>
-</tr>
-<tr>
-<td><strong>NanoBot</strong> (HKUDS/nanobot)</td>
-<td>2 (new)</td>
-<td>8 (1 closed, 7 open)</td>
-<td>0</td>
-<td><strong>中等活跃、迭代</strong> – 关键安全 PR 已合并，仍有待审查 PR</td>
-</tr>
-<tr>
-<td><strong>NanoClaw</strong> (nanocoai/nanoclaw)</td>
-<td>1 (open)</td>
-<td>3 (1 closed, 2 open)</td>
-<td>0</td>
-<td><strong>稳健、聚焦修复</strong> – 关键 Telegram 安全特性已合并，核心 Bug 仍在讨论</td>
-</tr>
-<tr>
-<td><strong>NullClaw</strong> (nullclaw/nullclaw)</td>
-<td>1 (new)</td>
-<td>3 (all open)</td>
-<td>0</td>
-<td><strong>低活跃</strong> – 单一缺陷（Content‑Type 重复）正被修复，PR 积压未合并</td>
-</tr>
-<tr>
-<td><strong>IronClaw</strong> (nearai/ironclaw)</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td><strong>静止/停滞</strong> – 过去 24 h 完全无变化</td>
-</tr>
-<tr>
-<td><strong>LobsterAI</strong> (netease-youdao/LobsterAI)</td>
-<td>0</td>
-<td>1 (open)</td>
-<td>0</td>
-<td><strong>低活跃</strong> – 仅一次 Windows 发布工作流 PR</td>
-</tr>
-<tr>
-<td><strong>TinyClaw</strong> (TinyAGI/tinyagi)</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td><strong>静止</strong></td>
-</tr>
-<tr>
-<td><strong>Moltis</strong> (moltis-org/moltis)</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td><strong>静止</strong></td>
-</tr>
-<tr>
-<td><strong>CoPaw</strong> (agentscope-ai/CoPaw)</td>
-<td>10 (new)</td>
-<td>14 (13 waiting, 1 merged)</td>
-<td>0</td>
-<td><strong>高活跃、快速迭代</strong> – 多 Bug 与功能 PR 同步推进</td>
-</tr>
-<tr>
-<td><strong>ZeptoClaw</strong> (qhkm/zeptoclaw)</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td><strong>静止</strong></td>
-</tr>
-<tr>
-<td><strong>ZeroClaw</strong> (zeroclaw-labs/zeroclaw)</td>
-<td>–</td>
-<td>–</td>
-<td>–</td>
-<td><strong>摘要生成失败</strong></td>
-</tr>
-</tbody></table>
-<blockquote>
-<p><strong>健康度划分</strong>（基于 Issue/PR 数量、发布频率、关键缺陷状态）：  </p>
-<ul>
-<li><strong>高活跃/承压</strong>：OpenClaw、CoPaw  </li>
-<li><strong>中等活跃/迭代</strong>：NanoBot、NanoClaw  </li>
-<li><strong>低活跃/停滞</strong>：NullClaw、LobsterAI、TinyClaw、Moltis、ZeptoClaw、IronClaw</li>
-</ul>
-</blockquote>
-<hr>
-<h3>3. OpenClaw 在生态中的定位</h3>
-<table>
-<thead>
-<tr>
-<th>维度</th>
-<th>OpenClaw</th>
-<th>同类项目对比</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>技术路线</strong></td>
-<td>面向个人 AI 助手的 <strong>全栈框架</strong>：UI/UX、渠道（Discord、WhatsApp、Telegram）、性能优化、插件安全。</td>
-<td>与 <strong>CoPaw</strong> 相似，均提供多渠道、插件生态；但 OpenClaw 更侧重 <strong>高并发 UI</strong> 与 <strong>跨平台渠道</strong> 的细节优化，而 CoPaw 更聚焦 <strong>多模态（文本/图像）</strong>、<strong>安全沙箱</strong> 与 <strong>token‑usage</strong> 控制。</td>
-</tr>
-<tr>
-<td><strong>社区规模</strong></td>
-<td>495 Issues / 500 PRs（近 1 k 活动记录），表明 <strong>较大社区</strong> 与 <strong>高贡献频率</strong>。</td>
-<td>CoPaw 也拥有 10 Issues / 14 PRs（活跃度高），但规模不及 OpenClaw；其余项目大多 &lt;10 Issues，社区相对封闭。</td>
-</tr>
-<tr>
-<td><strong>成熟度</strong></td>
-<td><strong>高活跃、承压</strong>：大量待合并 PR、关键 P0/P1 缺陷未解决，但 PR 通过率高，说明治理机制健全。</td>
-<td>NanoBot、NanoClaw 处于 <strong>迭代</strong> 阶段，缺陷数量少，但仍在关键功能（安全、WebSocket）上做细化；IronClaw、TinyClaw 等几乎无变化，属 <strong>停滞</strong>。</td>
-</tr>
-<tr>
-<td><strong>定位</strong></td>
-<td>以 <strong>“核心框架 + 多渠道 + 高性能 UI”</strong> 为核心价值，适合需要 <strong>统一 Agent 运行时</strong>、<strong>插件生态</strong> 的开发者与产品团队。</td>
-<td>CoPaw 更偏向 <strong>“多模态、跨平台 Agent 编排”</strong>，适合需要 <strong>图像/音频</strong> 与 <strong>企业级安全</strong> 的场景。</td>
-</tr>
-</tbody></table>
-<hr>
-<h3>4. 共同关注的技术方向</h3>
-<table>
-<thead>
-<tr>
-<th>方向</th>
-<th>涉及项目</th>
-<th>具体诉求/实现</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>安全/可靠性</strong></td>
-<td>OpenClaw、NanoBot、CoPaw、NanoClaw</td>
-<td>• 工具调用结构化校验（NanoBot #6147）<br>• Telegram Bot‑to‑Bot admission gate（NanoClaw #4111）<br>• SSE 缓冲/错误处理（CoPaw #8522）</td>
-</tr>
-<tr>
-<td><strong>错误透明度 &amp; 快速失败</strong></td>
-<td>NanoClaw (#3338)、CoPaw (#8500)</td>
-<td>• WebSocket 静默超时感知与错误上报<br>• 自动检查点失效时的明确 UI 提示</td>
-</tr>
-<tr>
-<td><strong>跨渠道一致性</strong></td>
-<td>OpenClaw、CoPaw、NanoClaw</td>
-<td>• 统一的 quoted‑reply / 上下文传递（Telegram、Feishu）<br>• 多通道语言/格式兼容（Signal、Discord、WhatsApp）</td>
-</tr>
-<tr>
-<td><strong>发布/部署自动化</strong></td>
-<td>LobsterAI (#2966)、NullClaw (文件路径安全 PR)</td>
-<td>• Windows‑specific codown SVN workflow<br>• 文件操作错误处理与路径转义（NanoClaw #4244）</td>
-</tr>
-<tr>
-<td><strong>文档/多语言</strong></td>
-<td>NullClaw (PR #1084, #1087)</td>
-<td>• Japanese &amp; Traditional Chinese documentation, lowering adoption barrier</td>
-</tr>
-<tr>
-<td><strong>性能/资源管理</strong></td>
-<td>OpenClaw (UI 渲染优化 PR #189936 等)、CoPaw (token‑usage PR #8061)</td>
-<td>• 减少冗余渲染、提升交互流畅度<br>• 限制每请求的 media 大小，防止 OOM</td>
-</tr>
-</tbody></table>
-<hr>
-<h3>5. 差异化定位分析</h3>
-<table>
-<thead>
-<tr>
-<th>维度</th>
-<th>OpenClaw</th>
-<th>NanoBot</th>
-<th>NanoClaw</th>
-<th>CoPaw</th>
-<th>NullClaw</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>功能侧重</strong></td>
-<td>综合 Agent 框架：UI、渠道、插件、性能、安全</td>
-<td>工具调用抽象、API Provider 统一、安全校验</td>
-<td>Telegram‑centric Bot 安全、文件操作、Telegram 富文本</td>
-<td>多模态（文本/图像/音频）、Feishu、桌面插件、安全沙箱</td>
-<td>轻量搜索/HTTP 适配（Exa）</td>
-</tr>
-<tr>
-<td><strong>目标用户</strong></td>
-<td>开发者、产品团队需要 <strong>可扩展、可视化</strong> 的个人助手</td>
-<td>研究者、需要 <strong>可编程工具调用</strong> 的 AI 实验平台</td>
-<td>偏好 <strong>Telegram</strong> 的机器人开发者、需要 <strong>跨 Bot 防护</strong> 的场景</td>
-<td>多渠道（Feishu、Telegram、Discord）且关注 <strong>安全、资源受限</strong> 的企业/开发者</td>
-<td>使用 <strong>Exa</strong> 或其他搜索引擎的轻量 AI Agent</td>
-</tr>
-<tr>
-<td><strong>技术架构</strong></td>
-<td>Monolithic‑ish core + modular UI/Channel plugins; heavy emphasis on <strong>front‑end performance</strong></td>
-<td>Modular provider layer, strong focus on <strong>structured tool calls</strong> and <strong>API contract validation</strong></td>
-<td>Light‑weight core, <strong>Telegram Bot API</strong> heavy, security‑first (admission gate)</td>
-<td>Modular multi‑agent runtime, <strong>WebSocket/SSE</strong>, <strong>Docker/container</strong> awareness, <strong>token‑budget</strong> enforcement</td>
-<td>Minimal HTTP client layer, <strong>Exa</strong> integration, <strong>i18n</strong> support</td>
-</tr>
-<tr>
-<td><strong>社区规模</strong></td>
-<td>最大（≈1k 活跃 PR/Issue）</td>
-<td>中等（≈10 PR）</td>
-<td>中等（≈3 PR）</td>
-<td>中等偏大（≈14 PR）</td>
-<td>很小（≈3 PR）</td>
-</tr>
-<tr>
-<td><strong>成熟度</strong></td>
-<td>高活跃、仍有 P0/P1 缺陷</td>
-<td>稳健、正在完善安全/兼容性</td>
-<td>稳健、聚焦关键缺陷</td>
-<td>高活跃、快速 Bug 修复</td>
-<td>低活跃、单一缺陷待合并</td>
-</tr>
-</tbody></table>
-<hr>
-<h3>6. 社区热度与成熟度</h3>
-<p>| 成熟度层级 |</p>
-<hr>
-<h2>同赛道项目详细报告</h2>
-<details>
-<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
-
-
-
-<p>好的，这是根据您提供的 NanoBot GitHub 数据生成的 2026-11-01 项目动态日报。</p>
-<hr>
-<h3><strong>NanoBot 项目动态日报 - 2026-11-01</strong></h3>
-<h4><strong>1. 今日速览</strong></h4>
-<p>NanoBot 项目在 2026-11-01 保持了中等偏上的活跃度。开发焦点集中在功能增强与稳定性修复上，有 8 个 Pull Request 处于活跃状态，表明开发工作持续进行。社区方面有 2 个新的功能需求提出，但尚未有已关闭的 Bug 或新版本发布，整体项目健康度稳定，处于迭代推进期。</p>
-<h4><strong>2. 版本发布</strong></h4>
-<p><em>本日本项目无新版本发布。</em></p>
-<h4><strong>3. 项目进展</strong></h4>
-<p>今日有 1 个 PR 被关闭，标志着一项重要的安全与兼容性修复完成：</p>
-<ul>
-<li><strong>PR #6147 [CLOSED] - fix(providers): tighten tool calls and compatibility fallbacks</strong> (<code>chengyongru</code>)<ul>
-<li><strong>状态</strong>: 已关闭 (推测为合并)</li>
-<li><strong>内容</strong>: 此修复移除了一个存在安全隐患的纯文本工具调用提取逻辑（#4662），要求必须使用 API 的结构化工具调用字段，并保留助手文本的原样输出。这显著提升了工具调用的安全性和可靠性，并解决了相关的回归问题。</li>
-<li><strong>意义</strong>: 这是优先级为 P1 的关键修复，增强了核心功能的健壮性，是项目向前迈出的重要一步。</li>
-</ul>
-</li>
-</ul>
-<p>另有 7 个 PR 仍在等待合并，涵盖了新提供商支持、通道修复、功能增强等多个方面，预示着未来版本将包含这些更新。</p>
-<h4><strong>4. 社区热点</strong></h4>
-<p>今日社区讨论的焦点主要集中在功能增强类 Issue 上：</p>
-<ul>
-<li><strong>Issue #5747 - [enhancement] Recovery: persist completed tool results at execution-batch boundaries</strong> (<code>xiexiahao</code>)<ul>
-<li><strong>链接</strong>: <code>HKUDS/nanobot#5747</code></li>
-<li><strong>热度</strong>: 3 条评论，为今日最高。</li>
-<li><strong>分析</strong>: 此 Issue 触及了运行时崩溃一致性的核心痛点。用户希望优化检查点机制，确保在多工具调用过程中即使发生崩溃，已完成的工具结果也能被持久化，从而提升系统的可靠性和可恢复性。这反映了用户对高稳定性 Agent 运行时环境的强烈需求。</li>
-</ul>
-</li>
-</ul>
-<h4><strong>5. Bug 与稳定性</strong></h4>
-<p>今日无新 Bug 报告。但有一个已关闭的 PR 处理了重要的稳定性问题：</p>
-<ul>
-<li><strong>已修复</strong>: <strong>PR #6147</strong> - 修复了因 <code>&lt;tool_call&gt;</code> 标记可能导致的意外工具执行和安全风险，并解决了相关回归问题。此修复已关闭，表明该 Bug 已得到解决。</li>
-<li><strong>待处理</strong>: <strong>PR #6194</strong> - <code>fix(api): release idle session locks</code>。此 PR 旨在修复一个导致已完成 API 请求的会话锁在注册表中无限期滞留的问题，通过使用 <code>WeakValueDictionary</code> 来允许回收空闲锁，有助于防止内存泄漏和提升系统稳定性。目前仍待合并。</li>
-</ul>
-<h4><strong>6. 功能请求与路线图信号</strong></h4>
-<p>社区提出了新的功能需求，同时多个 PR 正在推进相关功能：</p>
-<ul>
-<li><strong>新功能请求</strong>:<ul>
-<li><strong>Issue #6534</strong> - <code>[Signal] Transcribe audio attachments automatically</code>: 要求为 Signal 通道添加自动语音转录功能，以与其他通道保持一致。这表明多通道功能对齐是重要的路线图方向。</li>
-</ul>
-</li>
-<li><strong>可能纳入下一版本的 PR</strong>:<ul>
-<li><strong>PR #6446</strong> - 添加 <strong>Runcrate</strong> 提供商支持。</li>
-<li><strong>PR #5718</strong> - 添加 <strong>OpenRouter</strong> 原生图像生成 API 支持。</li>
-<li><strong>PR #5405</strong> - 增强技能系统，支持仅手动调用的模式。</li>
-<li><strong>PR #5825</strong> - 添加与提供商无关的结构化决策客户端。</li>
-<li><strong>PR #6163 &amp; #6264</strong> - 修复通道中提供商重试通知的传递问题。</li>
-</ul>
-</li>
-</ul>
-<h4><strong>7. 用户反馈摘要</strong></h4>
-<p>从 Issue 描述中提炼出以下用户痛点与诉求：</p>
-<ul>
-<li><strong>对高可用性的追求</strong>: Issue #5747 的提出者详细描述了多工具调用场景下的崩溃一致性窗口问题，显示出用户对 NanoBot 在复杂、长时间运行任务中的稳定性和数据安全有很高的期望。</li>
-<li><strong>对功能一致性的要求</strong>: Issue #6534 的提出者指出 Signal 语音消息功能落后于其他通道，反映了用户期望不同消息通道能提供无缝、一致的体验，避免功能短板。</li>
-</ul>
-<h4><strong>8. 待处理积压</strong></h4>
-<p>需要关注以下更新时间较早或长期未合并的项：</p>
-<ul>
-<li><strong>PR #5405</strong> - <code>feat(skills): support manual-only invocation</code>: 创建于 2026-08-16，虽在最近有更新，但生命周期较长。该功能对于控制技能自动执行风险很重要，建议维护者关注其进展。</li>
-<li><strong>PR #5718</strong> - <code>feat(provider): support OpenRouter native image generation API</code>: 创建于 2026-09-09，同样时间较长。图像生成是重要的功能扩展，应优先评估合并。</li>
-<li><strong>Issue #5747</strong> - 创建于 2026-09-12，但最近在 10-31 有活跃更新和讨论。此问题涉及核心运行时稳定性，虽非紧急 Bug，但属于重要的架构改进点，需要维护者制定计划。</li>
-</ul>
-<hr>
-<p><strong>报告生成说明</strong>: 本报告基于提供的 GitHub 数据快照生成，所有动态均指向相应的 GitHub Issue 或 Pull Request 页面，方便查阅详情。数据驱动分析旨在客观反映项目状态。</p>
-</details>
-
-<details>
-<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
-
-<p>⚠️ 摘要生成失败。</p>
-</details>
-
-<details>
-<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
-
-
-
-<p>好的，这是根据您提供的 NanoClaw GitHub 数据生成的 2026-11-01 项目动态日报。</p>
-<hr>
-<h3><strong>NanoClaw 项目动态日报 - 2026-11-01</strong></h3>
-<h4><strong>1. 今日速览</strong></h4>
-<p>NanoClaw 项目在 2026-11-01 的活跃度处于中等水平，开发节奏稳健。核心动态集中在对关键功能的优化与修复上， particularly 在 Telegram 通道的安全性与稳定性方面。一个重要的功能（Telegram Bot 门禁）已完成并关闭，同时针对 Codex WebSocket 超时的潜在风险和文件路径安全处理的 Bug 均得到了开发团队的关注。项目整体正朝着更稳定、更安全的方向演进。</p>
-<h4><strong>2. 版本发布</strong></h4>
-<p>无新版本发布。</p>
-<h4><strong>3. 项目进展</strong></h4>
-<p>今日最重要的进展是 <strong>PR #4111 的关闭</strong>，这标志着一个重要的安全功能已整合进主分支。</p>
-<ul>
-<li><p><strong>已合并/关闭的 PR：</strong></p>
-<ul>
-<li><strong>PR #4111 <code>[CLOSED] feat(telegram): bot-to-bot admission gate (doorman)</code></strong><ul>
-<li><strong>作者:</strong> shrwnsan</li>
-<li><strong>链接:</strong> <a href="https://github.com/nanocoai/nanoclaw/pull/4111">nanocoai/nanoclaw#4111</a></li>
-<li><strong>说明：</strong> 该 PR 实现了 Telegram Bot-to-Bot 通信模式的准入控制（Doorman）。当启用此模式时，它能有效阻止其他 Telegram 机器人意外唤醒 NanoClaw 智能体，从而避免潜在的无限回复循环。这是一个重要的稳定性与安全性增强，提升了在复杂 Bot 生态中的可靠性。</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><p><strong>待合并的 PR：</strong> 今日有两个待合并的 PR，均针对关键问题进行修复，表明团队正在积极解决已知问题。</p>
-<ul>
-<li><strong>PR #4244 <code>[OPEN] fix(host): propagate operational errors...</code></strong>：修复了文件操作中错误处理逻辑，避免将磁盘或权限错误误判为安全路径拒绝，提升了文件系统的健壮性。</li>
-<li><strong>PR #4243 <code>[OPEN] fix(telegram): escape </code>$<code> and keep line breaks in rich messages</code></strong>：修复了 Telegram 富文本消息中的格式问题，确保回复内容的正确显示，改善了终端用户体验。</li>
-</ul>
-</li>
-</ul>
-<h4><strong>4. 社区热点</strong></h4>
-<p>今日社区讨论的焦点非常明确，集中在 <strong>Issue #3338</strong>。</p>
-<ul>
-<li><strong>最活跃的 Issue：</strong><ul>
-<li><strong>Issue #3338 <code>[OPEN] [kind/bug] Codex WebSocket idle retry is hidden until NanoClaw’s 10-minute turn timeout</code></strong><ul>
-<li><strong>作者:</strong> ionescu77 | <strong>评论数:</strong> 4</li>
-<li><strong>链接:</strong> <a href="https://github.com/nanocoai/nanoclaw/issues/3338">nanocoai/nanoclaw#3338</a></li>
-<li><strong>分析：</strong> 该 Issue 揭示了一个影响用户体验的严重潜在问题：当 Codex WebSocket 连接停滞时，用户请求可能会静默等待长达 10 分钟，而 NanoClaw 无法感知到底层已发生超时和重试。这反映了社区对<strong>系统透明度和错误反馈机制</strong>的强烈诉求。4条评论的参与度表明开发者对此问题非常关注，正在积极讨论根因和解决方案。</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<h4><strong>5. Bug 与稳定性</strong></h4>
-<p>今日报告的 Bug 按严重程度排列如下：</p>
-<ol>
-<li><p><strong>高严重度 - 核心功能阻塞性问题：</strong></p>
-<ul>
-<li><strong>Issue #3338 - Codex WebSocket 静默超时：</strong> 此问题可能导致单个请求长时间无响应，严重影响可用性。<strong>目前尚无明确的 Fix PR</strong>，但 Issue 已被积极讨论，很可能成为近期的开发重点。</li>
-</ul>
-</li>
-<li><p><strong>中严重度 - 功能缺陷与稳定性风险：</strong></p>
-<ul>
-<li><strong>PR #4244 (待合并) - AnchoredDir 错误处理：</strong> 此修复能防止因特定操作条件导致的误判，避免潜在的功能中断，对系统稳定性有直接贡献。<strong>已有 Fix PR。</strong></li>
-<li><strong>PR #4243 (待合并) - Telegram 富文本格式错误：</strong> 此 Bug 直接影响输出内容的正确性，属于功能性缺陷。<strong>已有 Fix PR。</strong></li>
-</ul>
-</li>
-</ol>
-<h4><strong>6. 功能请求与路线图信号</strong></h4>
-<ul>
-<li><strong>社区需求：</strong> Issue #3338 的讨论中隐含了社区对<strong>更完善的错误传播和状态监控</strong>的需求。用户期望系统能更早地感知到底层服务的故障并给出明确反馈，而不是默默等待。</li>
-<li><strong>路线图信号：</strong> PR #4111 的合并表明项目正将<strong>安全与准入控制</strong>作为优先事项，特别是在多 Bot 集成的通道（如 Telegram）上。这暗示未来版本可能会在更多通道上实现类似的安全策略。同时，对 WebSocket 和文件操作等基础组件的持续修复（PR #4243, #4244）表明项目正在夯实底层架构。</li>
-</ul>
-<h4><strong>7. 用户反馈摘要</strong></h4>
-<p>从 Issue #3338 的讨论中可以提炼出以下真实用户痛点：</p>
-<ul>
-<li><strong>痛点：</strong> 用户期望在遇到后端服务（如 Codex）临时故障时，能快速失败并得到明确的错误提示，而不是经历一个漫长的、看似“卡死”的等待期。</li>
-<li><strong>场景：</strong> 在生产环境或交互式使用中，这种静默的失败会极大地降低效率和用户体验，让用户对系统状态产生不确定性。</li>
-<li><strong>诉求：</strong> 希望 NanoClaw 能够更智能地处理底层超时，实现快速失败和优雅降级。</li>
-</ul>
-<h4><strong>8. 待处理积压</strong></h4>
-<ul>
-<li><strong>需关注的高优先级 Issue：</strong><ul>
-<li><strong>Issue #3338</strong>：创建于 2026-08-18，至今已超过两个月。虽然最近（2026-10-31）才被重新激活并有了4条评论，但其长期未被解决的状态值得维护者关注。该问题影响核心工作流，建议优先投入资源进行修复。</li>
-</ul>
-</li>
-<li><strong>需关注的长期 PR：</strong><ul>
-<li>当前数据中未显示有长期滞留的 PR。新创建的 PR #4243 和 #4244 均处于活跃状态，表明开发流程相对健康。</li>
-</ul>
-</li>
-</ul>
-<hr>
-<p><strong>报告生成时间：</strong> 2026-11-01
-<strong>数据来源：</strong> GitHub API for <code>nanocoai/nanoclaw</code></p>
-</details>
-
-<details>
-<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
-
-<p><strong>今日速览</strong><br>Over the past 24 hours, nullclaw received 1 new issue and 3 new Pull Requests while logging 0 merges and no releases. The standout inbound change is #1086, a targeted fix for a duplicate <code>Content-Type</code> header that was blocking Exa-powered web searches—directly closing the reported #1085. Two additional PRs (#1084, #1087) continue the project&#39;s push into Japanese and Traditional Chinese documentation, broadening its accessibility footprint. Activity remains contribution-heavy but merge throughput is currently stagnant, keeping the version cycle paused.<br>🔗 <a href="https://github.com/nullclaw/nullclaw/issues/1085">Issue #1085</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1086">PR #1086</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1087">PR #1087</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1084">PR #1084</a></p>
-<p><strong>版本发布</strong><br>No new releases were tagged today. The project remains on its current stable version with no breaking changes or migration notes.</p>
-<p><strong>项目进展</strong><br>Zero PRs were merged in the last 24h, but 3 open PRs signal meaningful forward motion. #1086 (&quot;fix(http): send a single Content-Type when callers pass their own&quot;) is the direct resolution to the blocking Exa web_search failure in #1085, and once merged will restore functional search for Exa users. Meanwhile, #1084 and #1087 expand documentation coverage to Japanese and Traditional Chinese, respectively, advancing the project&#39;s i18n roadmap. Progress is driven by inbound contribution velocity rather than merge output today.<br>🔗 <a href="https://github.com/nullclaw/nullclaw/pull/1086">PR #1086</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1084">PR #1084</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1087">PR #1087</a></p>
-<p><strong>社区热点</strong><br>The most discussed item is #1085, where Exa returns HTTP 400 due to duplicated <code>Content-Type: application/json</code> headers, breaking <code>web_search</code> and causing the agent to answer without results. The adjacent #1086 by the same author (Krakazybik) proposes the minimal fix. Localization PRs #1084 (Japanese) and #1087 (Traditional Chinese) also attracted attention, reflecting sustained user demand for multilingual access and indicating that community language needs are a key discussion driver.<br>🔗 <a href="https://github.com/nullclaw/nullclaw/issues/1085">Issue #1085</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1086">PR #1086</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1084">PR #1084</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1087">PR #1087</a></p>
-<p><strong>Bug 与稳定性</strong>  </p>
-<ul>
-<li><strong>#1085 (High)</strong>: Exa <code>web_search</code> fails with <code>InvalidResponse</code> because the HTTP request carries two <code>Content-Type: application/json</code> headers, triggering Exa&#39;s 400 rejection. The agent silently returns answers without search results.  <ul>
-<li><strong>Fix Status</strong>: #1086 is open and directly closes #1085; merging will resolve the regression.</li>
-</ul>
-</li>
-<li>No other bugs, crashes, or regressions were reported in the 24h window.<br>🔗 <a href="https://github.com/nullclaw/nullclaw/issues/1085">Issue #1085</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1086">PR #1086</a></li>
-</ul>
-<p><strong>功能请求与路线图信号</strong><br>No new feature requests appeared in the last 24h. However, the pair of documentation localization PRs (#1084, #1087) serve as strong route-map signals: they indicate that multilingual docs are on the maintainers&#39; radar and likely part of the next release cycle&#39;s scope, aiming to lower adoption barriers for non-English users.<br>🔗 <a href="https://github.com/nullclaw/nullclaw/pull/1084">PR #1084</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1087">PR #1087</a></p>
-<p><strong>用户反馈摘</strong><br>Users relying on <code>web_search</code> with <code>search_provider: &quot;exa&quot;</code> report silent failures: the agent returns an answer without search results because Exa rejects the malformed request. The root cause—duplicate headers—is a technical blocker causing significant friction, as the search functionality simply ceases to work. Conversely, feedback on the docs localization PRs is overwhelmingly positive, with the community viewing the Japanese and Traditional Chinese adaptations as direct improvements to usability and inclusivity.<br>🔗 <a href="https://github.com/nullclaw/nullclaw/issues/1085">Issue #1085</a></p>
-<p><strong>待处理积压</strong><br>Within the 24h data window, no extreme backlog items are visible. However, three PRs (#1084, #1086, #1087) were opened today and remain unmerged, suggesting the review pipeline is currently idle rather than bottlenecked. Maintainers should monitor whether this accumulation pattern persists; if unmerged PRs age beyond a few days, a review triage check-in may be warranted to sustain contributor momentum.<br>🔗 <a href="https://github.com/nullclaw/nullclaw/pull/1086">PR #1086</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1084">PR #1084</a> | <a href="https://github.com/nullclaw/nullclaw/pull/1087">PR #1087</a></p>
-</details>
-
-<details>
-<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
-
-
-
-<p>好的，这是根据您提供的 LobsterAI GitHub 数据生成的 2026-11-01 项目动态日报。</p>
-<hr>
-<h3><strong>LobsterAI 项目动态日报 - 2026-11-01</strong></h3>
-<h4><strong>1. 今日速览</strong></h4>
-<p>LobsterAI 项目在过去24小时内活跃度较低。唯一动态为一条新增的、处于待合并状态的 Pull Request，旨在为 Windows 平台添加面向 Codown 的自动化发布工作流。无新 Issues 提出、无版本发布、无已合并的 PR，表明项目核心开发活动可能处于相对静止期，维护者重心可能集中在发布流程的完善上。</p>
-<h4><strong>2. 版本发布</strong></h4>
-<ul>
-<li><strong>无新版本发布。</strong></li>
-</ul>
-<h4><strong>3. 项目进展</strong></h4>
-<ul>
-<li><strong>待处理 PR：</strong> <strong>#2966</strong> <code>[OPEN] [area: build, platform: windows] feat(release): add codown SVN publish workflow</code><ul>
-<li><strong>作者：</strong> fisherdaddy</li>
-<li><strong>摘要：</strong> 该 PR 旨在为 LobsterAI 添加一套发布工具链，用于构建签名安装程序并将其提交至 Codown 内部的 SVN 滴管（drop）目录。部署方式仍为手动：脚本会输出工单 URL 和公开下载地址，但不会自动创建工单或打开浏览器。</li>
-<li><strong>新增命令：</strong> <code>npm run release:codown</code> 等。</li>
-<li><strong>分析：</strong> 此项进展标志着项目在<strong>构建与部署自动化</strong>方面迈出重要一步，特别是针对 Windows 平台的发布流程。它将提升项目发布到特定分发渠道（Codown）的效率和可靠性，但目前尚未合并，说明工作流仍在测试或评审阶段。<strong>链接：</strong> <a href="https://github.com/netease-youdao/LobsterAI/pull/2966">netease-youdao/LobsterAI PR #2966</a></li>
-</ul>
-</li>
-</ul>
-<h4><strong>4. 社区热点</strong></h4>
-<ul>
-<li><strong>无活跃讨论。</strong> 今日无新 Issues，社区暂无热点话题。</li>
-</ul>
-<h4><strong>5. Bug 与稳定性</strong></h4>
-<ul>
-<li><strong>无新 Bug 报告。</strong></li>
-</ul>
-<h4><strong>6. 功能请求与路线图信号</strong></h4>
-<ul>
-<li><strong>直接信号：</strong> PR #2966 本身就是一个强烈的路线图信号，表明项目维护团队正将资源投入到<strong>发布基础设施</strong>的建设中，特别是针对 Windows 平台的自动化发布。</li>
-<li><strong>间接推断：</strong> 对 Codown 发布流程的支持，暗示 LobsterAI 可能计划或正在通过该渠道进行版本分发，这可以被视为一个面向特定用户群体（可能是企业或内部用户）的功能发布前兆。</li>
-</ul>
-<h4><strong>7. 用户反馈摘要</strong></h4>
-<ul>
-<li><strong>无用户反馈数据。</strong> 由于今日无 Issues 更新，无法从评论中提取用户痛点或使用场景。</li>
-</ul>
-<h4><strong>8. 待处理积压</strong></h4>
-<ul>
-<li><strong>无长期未响应的重要 Issue 或 PR。</strong> 当前数据未显示存在明显的积压项。</li>
-</ul>
-<hr>
-<p><strong>报告生成说明：</strong> 本报告基于提供的 GitHub 数据生成，数据覆盖时间为过去24小时。对于数据中未涵盖的方面，已明确标注“无”或“无数据”。</p>
-</details>
-
-<details>
-<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
-
-<p><strong>CoPaw 项目每日报告（2026‑11‑01）</strong>  </p>
-<hr>
-<h3>1. 今日速览</h3>
-<ul>
-<li>过去 24 小时内 <strong>10 条新开/活跃 Issue</strong> 与 <strong>14 条 PR</strong>（13 待合并、1 已合并），没有新版本发布。  </li>
-<li>Issue 讨论主要集中在 <strong>Bug</strong>（约 7 条）与 <strong>功能需求</strong>（2 条），活跃度适中，评论数在 1‑4 条之间。  </li>
-<li>PR 多为 <strong>bug 修复</strong>、<strong>功能增强</strong> 与 <strong>测试改进</strong>，整体进度保持稳健，但若干关键 Bug 仍未得到正式修复。  </li>
-<li>社区整体健康度： Issue 数量与 PR 数量保持平衡，代码审查及合并速度尚可，但高影响 Bug 仍在等待 Review，需关注后续进展。</li>
-</ul>
-<hr>
-<h3>2. 版本发布</h3>
-<ul>
-<li><strong>无新版本发布</strong>（<code>New releases: 0</code>）。</li>
-</ul>
-<hr>
-<h3>3. 项目进展</h3>
-<ul>
-<li><strong>已合并/关闭的重要 PR</strong>：  <ul>
-<li><strong>#8338</strong> – <em>fix(channels): carry Telegram quoted reply context into the agent</em>（已关闭）。此 PR 解决了 Telegram 端丢失 <code>reply_to_message</code> 上下文的问题，提升了跨平台会话的上下文完整性。</li>
-</ul>
-</li>
-<li><strong>待合并的关键 PR</strong>（截至 2026‑11‑01）：  <ul>
-<li><strong>#8522</strong> – <em>fix(console): disable nginx buffering on /console/chat SSE</em>（first‑time‑contributor）。直接针对 Issue #8516（SSE 缓冲）提供修复，已在审查中。  </li>
-<li><strong>#8034</strong> – <em>fix(providers): bound inline media per request, not just per file</em>（Under Review）。针对大量 inline 图片导致的请求体过大问题，有望在下一轮审查通过。  </li>
-<li><strong>#8509</strong> – <em>fix(channels): resolve desktop plugin installation and repair failures</em>（size/M）。聚焦桌面插件的安装/修复流程，若合并将提升用户安装体验。  </li>
-<li>其余 PR（如 #8061、#8060、#8031、#8029、#8028 等）主要涉及 <strong>token‑usage</strong>、<strong>安全</strong>、<strong>浏览器配置</strong>、<strong>测试异步泄漏</strong> 等细节，已进入审查或等待作者回应。</li>
-</ul>
-</li>
-</ul>
-<p><strong>项目整体向前迈进</strong>：本轮主要围绕 <strong>错误处理</strong>（如 SSE 缓冲、Docker 权限、Telegram 上下文）与 <strong>用户体验</strong>（UI 复制、回复内容缺失）进行改进，代码基础保持活跃，合并速度与审查质量均保持可控。  </p>
-<hr>
-<h3>4. 社区热点</h3>
-<table>
-<thead>
-<tr>
-<th>编号</th>
-<th>标题（简要）</th>
-<th>链接</th>
-<th>关键诉求</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>#8424</strong></td>
-<td><code>server/discover</code> 返回 HTTP 404 + JSON‑RPC ‑32601，导致老 MCP 服务器无法回退 legacy 握手</td>
-<td><a href="https://github.com/agentscope-ai/QwenPaw/issues/8424">https://github.com/agentscope-ai/QwenPaw/issues/8424</a></td>
-<td>需要 <strong>硬失败 → 软降级</strong>（回退至 <code>initialize</code> 握手），让 legacy‑only 服务器仍能正常工作。</td>
-</tr>
-<tr>
-<td><strong>#8315</strong></td>
-<td>Feishu 频道在 <code>HTTP_PROXY/HTTPS_PROXY</code> 环境下因缺少 <code>NO_PROXY=feishu.cn</code> 导致 426 Upgrade Required</td>
-<td><a href="https://github.com/agentscope-ai/QwenPaw/issues/8315">https://github.com/agentscope-ai/QwenPaw/issues/8315</a></td>
-<td>必须 <strong>自动在代理配置中排除 feishu.cn</strong>，否则 WebSocket 与 token 请求均失败。</td>
-</tr>
-<tr>
-<td><strong>#8500</strong></td>
-<td>Auto‑Dream 在 extract 步骤解析失败时 <strong>沉默丢弃全天记忆</strong>，随后仍检查点文件，导致内容不可恢复</td>
-<td><a href="https://github.com/agentscope-ai/QwenPaw/issues/8500">https://github.com/agentscope-ai/QwenPaw/issues/8500</a></td>
-<td>需要 <strong>明确错误处理</strong>，在失败时不检查点，并在 UI 上给出明确提示。</td>
-</tr>
-</tbody></table>
-<blockquote>
-<p>这三条 Issue 的评论数</p>
-</blockquote>
-</details>
-
-<details>
-<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
 
 <p>⚠️ 摘要生成失败。</p>
 </details>

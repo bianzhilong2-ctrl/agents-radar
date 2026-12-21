@@ -6,7 +6,200 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://duanyytop.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 03:35:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:47:38 +0000</lastBuildDate>
+    <item>
+      <title>AI 工具生态周报 2026-12-21</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-21/ai-weekly</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-21/ai-weekly</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI 工具生态周报 2026-W52 覆盖日期: 2026-11-03 ~ 2026-12-18 | 生成时间: 2026-12-21 06:38 UTC AI 工具生态周报（2026-W52） 1. 本周要闻 2026-12-18 | Anthropic 发布 FlashProve：为 LLM 输出提供正式密码学证明，解决模型被中间路由或篡改的可信度问题。 2026-12-18 | Anthropic 发布 Model Hardware Standard (MHS) 研究预览，定义 AI 代理安全控制物理设备的标准。 2026-12-18 | Anthropic 披露 “Disrupting deceptive recruitment” 案例，遏制利用 Claude 进行欺骗性招募的网络。 2026-12-18 | OpenAI 发布企业信号元数据（Download Enterprise Signals、Pbc Impact Report）。 2026-12-18 | GitHub Trending 上 openai/plugins 单日 +1,248 星，BitterSecurit...</description>
+      <content:encoded><![CDATA[<h1>AI 工具生态周报 2026-W52</h1>
+<blockquote>
+<p>覆盖日期: 2026-11-03 ~ 2026-12-18 | 生成时间: 2026-12-21 06:38 UTC</p>
+</blockquote>
+<hr>
+<h1>AI 工具生态周报（2026-W52）</h1>
+<h2>1. 本周要闻</h2>
+<ul>
+<li><strong>2026-12-18</strong> | Anthropic 发布 <strong>FlashProve</strong>：为 LLM 输出提供正式密码学证明，解决模型被中间路由或篡改的可信度问题。</li>
+<li><strong>2026-12-18</strong> | Anthropic 发布 <strong>Model Hardware Standard (MHS)</strong> 研究预览，定义 AI 代理安全控制物理设备的标准。</li>
+<li><strong>2026-12-18</strong> | Anthropic 披露 <strong>“Disrupting deceptive recruitment”</strong> 案例，遏制利用 Claude 进行欺骗性招募的网络。</li>
+<li><strong>2026-12-18</strong> | OpenAI 发布企业信号元数据（Download Enterprise Signals、Pbc Impact Report）。</li>
+<li><strong>2026-12-18</strong> | GitHub Trending 上 <code>openai/plugins</code> 单日 +1,248 星，<code>BitterSecurity/Decepticon</code> 单日 +1,419 星。</li>
+<li><strong>2026-12-16</strong> | Anthropic 完成 IPO，募资约 935 亿美元。</li>
+<li><strong>2026-12-16</strong> | AI 视频生成开源化：<code>hyperframes</code> 单日 +3.1k Star。</li>
+<li><strong>2026-12-16</strong> | 向量数据库进入“存算一体/极致压缩”新阶段（LEANN、OpenViking、PageIndex 等）。</li>
+</ul>
+<h2>2. CLI 工具进展</h2>
+<ul>
+<li><strong>生态趋势</strong>：AI CLI 工具正从单一模型调用向<strong>多模型、多提供商统一接入、协同编辑与生产级稳定性</strong>迁移。</li>
+<li><strong>各工具动态</strong>（数据缺失以“未知”或“无活动”标注）：<ul>
+<li><strong>Claude Code</strong>：数据缺失；社区关注多账户/认证、MCP OAuth、成本/稳定性。</li>
+<li><strong>OpenAI Codex</strong>：数据缺失。</li>
+<li><strong>Gemini CLI</strong>：数据缺失（12-16 曾发布 v0.69.0、v0.70.0-preview.0）。</li>
+<li><strong>GitHub Copilot CLI</strong>：12-16 发布 v1.0.128-2/-1/-0；关注企业认证、MCP OAuth、Windows 兼容。</li>
+<li><strong>Kimi Code CLI</strong>：无活动。</li>
+<li><strong>OpenCode</strong>：12-16 10 issues / 10 PRs；关注推理模型支持、工具调度权限、Agent 运行时确定性。</li>
+<li><strong>Pi</strong>：12-18 集中功能诉求：多提供商抽象与 Schema 统一、结构化错误透传、实时协作编辑（Canvas 同步）、流式传输 Keepalive、文件操作一致性、MCP/OAuth 与 Token 刷新、Windows 守护进程化、新模型适配（GPT-6.3 Astra 持久化推理）。</li>
+<li><strong>Qwen Code</strong>：数据缺失。</li>
+<li><strong>DeepSeek TUI</strong>：12-16 6 issues / 8 PRs；关注 Windows 兼容、推理模型支持、工具调度一致性。</li>
+</ul>
+</li>
+<li><strong>共同方向</strong>：新用户引导体验重构、多提供商抽象、结构化错误透传、实时协作编辑、流式传输与 Keepalive、文件操作一致性、MCP/OAuth 与 Token 刷新、Windows 守护进程化、最新模型适配。</li>
+</ul>
+<h2>3. AI Agent 生态</h2>
+<ul>
+<li><strong>生态态势</strong>：头部项目深耕工程化与安全，长尾项目处于探索或沉寂期。</li>
+<li><strong>成熟项目</strong>：LobsterAI、CoPaw 高频迭代，跨平台统一治理，MCP 生态建设；Hermes Agent 等数据缺失。</li>
+<li><strong>安全工程</strong>：NullClaw、IronClaw 聚焦 Shell 隔离、安全策略执行、审批链路修复。</li>
+<li><strong>沉寂项目</strong>：TinyClaw、ZeptoClaw 无活动；OpenClaw、NanoBot 等数据缺失。</li>
+</ul>
+<h2>4. 开源趋势</h2>
+<ul>
+<li><strong>Agent 技能化与工程化成主流</strong>：<code>openai/plugins</code>、<code>Skills</code>、<code>Claude Code Best Practice</code>、<code>Gemini Skills</code> 等占榜前列。</li>
+<li><strong>自主攻防型 Agent 爆发</strong>：Decepticon 登顶，具备侦察、漏洞利用、横向移动全链路自动化能力。</li>
+<li><strong>RAG 基建向“记忆层”与“上下文压缩”深化</strong>：mem0、claude-mem、headroom 等项目受关注。</li>
+<li><strong>垂直场景 Agent 井喷</strong>：股票分析、PPT 生成、求职投递、编程助手等。</li>
+<li><strong>向量数据库进入“存算一体/极致压缩”</strong>：LEANN、OpenViking、PageIndex 等新项目。</li>
+</ul>
+<h2>5. HN 社区热议</h2>
+<ul>
+<li>本周无 HN AI 社区数据。</li>
+</ul>
+<h2>6. 官方动态</h2>
+<ul>
+<li><strong>Anthropic</strong>：<ul>
+<li>FlashProve（可验证推理）</li>
+<li>Model Hardware Standard (MHS)</li>
+<li>Economic Index 报告（AI-exposed 行业劳动生产率加速）</li>
+<li>“Disrupting deceptive recruitment”</li>
+<li>IPO 完成</li>
+</ul>
+</li>
+<li><strong>OpenAI</strong>：<ul>
+<li>Download Enterprise Signals、Pbc Impact Report（元数据）</li>
+</ul>
+</li>
+</ul>
+<h2>7. 下周信号</h2>
+<ul>
+<li>关注 MCP/OAuth 标准化与多模型 Provider 抽象。</li>
+<li>关注 Pi 的新版本发布（功能诉求集中）。</li>
+<li>关注 OpenClaw 数据恢复与项目动态。</li>
+<li>关注向量数据库的“无向量/极致压缩”方案持续迭代。</li>
+<li>关注 Agent 技能框架的质量门禁与工程化落地。</li>
+</ul>
+<hr>
+<p><em>本日报由 <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Tools Weekly Digest 2026-12-21</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-21/ai-weekly-en</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-21/ai-weekly-en</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI Tools Ecosystem Weekly Report 2026-W52 Coverage: 2026-11-03 ~ 2026-12-18 | Generated: 2026-12-21 06:38 UTC AI Tools Ecosystem Weekly Report (2026-W52) Data source: Daily digests from 2026-12-18, 2026-12-16, 2026-11-19, and 2026-11-03 (covering AI CLI tool activity, OpenClaw/agent ecosystems, GitHub Trending trends, and Hacker News sentiment).Scope: 7-day inferred window focusing on the most recent cluster (Dec 16–18) with trend anchors from earlier dates. 1. Week&amp;#39;s Top Stories Multi-provi...</description>
+      <content:encoded><![CDATA[<h1>AI Tools Ecosystem Weekly Report 2026-W52</h1>
+<blockquote>
+<p>Coverage: 2026-11-03 ~ 2026-12-18 | Generated: 2026-12-21 06:38 UTC</p>
+</blockquote>
+<hr>
+<h1>AI Tools Ecosystem Weekly Report (2026-W52)</h1>
+<p><strong>Data source</strong>: Daily digests from 2026-12-18, 2026-12-16, 2026-11-19, and 2026-11-03 (covering AI CLI tool activity, OpenClaw/agent ecosystems, GitHub Trending trends, and Hacker News sentiment).<br><strong>Scope</strong>: 7-day inferred window focusing on the most recent cluster (Dec 16–18) with trend anchors from earlier dates.</p>
+<hr>
+<h2>1. Week&#39;s Top Stories</h2>
+<ul>
+<li><strong>Multi-provider CLI unification accelerates</strong>: Across Claude Code, Gemini CLI, and Pi, communities converge on Provider abstraction, standardized error contracts (HTTP status, provider codes, retry flags), and MCP/OAuth token refresh flows. Pi (#8643, #5363, #4, #11071) leads with Amazon Bedrock‑Mantle integration, unified OpenAI‑compatible schemas, and automatic re-login loops.</li>
+<li><strong>GitHub Copilot CLI rapid iteration</strong>: Three releases in two days (v1.0.128-2/-1/-0) signal aggressive feature/bug churn; enterprise auth, MCP OAuth, Entra/tenant, and Windows security‑software compatibility top the complaint list.</li>
+<li><strong>OpenClaw hits weekly high‑water mark</strong>: 491–500 daily Issues/PRs; v2026.10.10 released with PostgreSQL credential scrubbing in backups, Codex enhancements, and a suite of P0/P1 bug fixes (doctor hangs, native host integrity failures, session recovery checkpoints). Technical debt tracked by clawsweeper remains a release‑coordination challenge.</li>
+<li><strong>MCP/OAuth &amp; tenant management become platform bottlenecks</strong>: Claude Code (multi‑connector accounts, #27302), Copilot CLI (Entra OneAuth paste failure, #5452), and DeepSeek TUI (ChatGPT auth check blocking v0.10.3, #7203) all report elevated issue volumes around account switching, explicit tenant selection, and browser fallback flows.</li>
+<li><strong>Agent Skills standardization reaches critical mass</strong>: Google‑labs <code>stitch‑skills</code>, NVIDIA <code>SkillEvaluator</code>, and <code>obra/superpowers</code> trend toward MCP/Skill‑based interoperability, shifting developer focus from “building agents” to “standardizing reusable skill packages.”</li>
+<li><strong>Anthropic &amp; OpenAI infrastructure pushes</strong>: Anthropic unveils FlashProve (cryptographically verified LLM inference), Model Hardware Standard research preview (Physical AI hardware control), and Dec 2026 Economic Index (+6pp productivity in AI‑exposed industries, no significant wage displacement). OpenAI publishes enterprise‑signal metadata, Pbc Impact Report 2026, and implicit GPT‑6.3 Astra hints.</li>
+</ul>
+<hr>
+<h2>2. CLI Tools Progress</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Activity This Week</th>
+<th>Key Releases / PRs</th>
+<th>Focus Areas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Claude Code</strong></td>
+<td>High issue engagement (10+ hot topics daily); v2.1.328 released</td>
+<td>1 doc‑fix PR; active debate on MCP <code>onFailure: &quot;block&quot;</code> defaults</td>
+<td>Multi‑connector auth, memory‑context management, cost/stability transparency</td>
+</tr>
+<tr>
+<td><strong>Gemini CLI</strong></td>
+<td>Rapid nightly night builds (v0.69.0, v0.70.0‑preview)</td>
+<td>Subagent reliability, Agent hang‑ups, Skills active calling, Browser Agent config</td>
+<td>ACP mode tool output handling, streaming stability, model‑loading consistency</td>
+</tr>
+<tr>
+<td><strong>GitHub Copilot CLI</strong></td>
+<td>3 releases (v1.0.128‑2/-1/-0); 0 merged PRs listed</td>
+<td>Enterprise auth, MCP OAuth, Entra/tenant, Windows security‑software compatibility</td>
+<td>Version flood indicates aggressive feature churn; OAuth token refresh UX under scrutiny</td>
+</tr>
+<tr>
+<td><strong>Pi</strong></td>
+<td>10 Issues, 5 PRs</td>
+<td>Fullscreen performance, context‑window inconsistency, vendor extension, extension API</td>
+<td>TUI‑native canvas collaboration, Windows daemonization (#13301), structured error propagation</td>
+</tr>
+<tr>
+<td><strong>OpenCode</strong></td>
+<td>10 Issues, 10 PRs daily; no new release</td>
+<td>QoL fixes, LiteLLM migration, ACP discovery</td>
+<td>Free‑tier billing crisis sparks community discussion; model‑gateway migration activity</td>
+</tr>
+<tr>
+<td><strong>DeepSeek TUI</strong></td>
+<td>6–15 Issues, 8–15 PRs; v0.10.3 blocked by #7203 auth check</td>
+<td>Render fixes, cross‑platform adaptation, provider gateway extensions</td>
+<td>Windows snapshot/CPU issues (#7809, #7804), provider routing under optional parameters</td>
+</tr>
+<tr>
+<td><strong>Kimi Code CLI</strong></td>
+<td>0 activity; 1 closed doc PR</td>
+<td>Minimal momentum; Zed editor integration only</td>
+<td>Low community activity</td>
+</tr>
+<tr>
+<td><strong>Qwen Code / OpenAI Codex</strong></td>
+<td>Summary generation failures; data unavailable</td>
+<td>–</td>
+<td>Activity obscured; previously noted as integrated within broader Copilot ecosystem</td>
+</tr>
+</tbody></table>
+<p><em>Notable</em>: Only Pi and OpenCode provide extractable Issue/PR counts; all others rely on community‑reported changelogs or remain data‑silent.</p>
+<hr>
+<h2>3. AI Agent Ecosystem</h2>
+<ul>
+<li><strong>OpenClaw</strong>: Peaks at 500 daily PRs; v2026.10.10 released with backup security hardening (PostgreSQL credential exclusion, webhook token de‑symlinking). P0/P1 blockers: <code>doctor</code> full‑mode hangs, native host execution integrity failures, session recovery checkpoint invalidation. <code>clawsweeper</code> robot flags 10+ dated todos and no‑new‑fix PRs for cleanup.</li>
+<li><strong>CoPaw (QwenPaw)</strong>: 21–34 daily Issues, 28–45 PRs; high iteration velocity but rising bug density. Priorities: local model GPU/MLX support, streaming reliability, UI/UX pain points, and MCP ecosystem expansion.</li>
+<li><strong>Hermes Agent</strong>: 50 daily Issues/PRs; canary v1.0.4+canary released. Rapid feature drift noted; personalization via long‑term memory and skill acquisition is the differentiating hook.</li>
+<li><strong>LobsterAI</strong>: Retains ⭐⭐⭐⭐⭐ health rating; 90%+ merge rate, cross‑platform permission sync, and active MCP ecosystem extension. Stable but no new release this week.</li>
+<li><strong>NullClaw / IronClaw</strong>: 0 activity; exposed security‑critical shell/policy bugs (credential leak, Cron isolation) with no fix PRs. Flagged as middle‑low health; effectively in maintenance mode.</li>
+<li><strong>TinyClaw / ZeptoClaw / ZeroClaw</strong>: Silence; no recent activity.</li>
+<li><strong>NanoBot</strong>: 23 Issues, 15 PRs (5 merged/9 pending); TLS/container security, credential‑leak focus; merge‑to‑open ratio ~73%, contributing flow remains healthy.</li>
+<li><strong>Ecosystem signal</strong>: Headframe projects (LobsterAI, CoPaw) invest heavily in MCP governance, cross‑platform stability, and commercialization pathways. Lower‑layer frameworks (NullClaw, IronClaw) battle isolated‑shell security bugs. Core reference (OpenClaw) maintains high fix velocity but faces release‑coordination friction.</li>
+</ul>
+<hr>
+<h2>4. Open Source Trends</h2>
+<ul>
+<li><strong>Agent Skills &amp; MCP Standardization</strong>: Google‑labs <code>stitch‑skills</code>, NVIDIA <code>SkillEvaluator</code>, and <code>obra/superpowers</code> lead the shift toward MCP‑compatible, versioned skill packages. The “skill as code, versioned as repo” paradigm is becoming the de facto interop layer across Claude Code, Copilot CLI, and Gemini CLI.</li>
+<li><strong>Context Compression &amp; Token Efficiency</strong>: <code>mksglu/context-mode</code> claims 99% token reduction via local SQLite FTS5 retrieval; <code>LENN</code> (no‑vector RAG) and <code>headroom</code> (sliding‑window context) target long‑context cost and hallucination. These rank high on GitHub Trending and Topic lists.</li>
+<li><strong>Local/Privacy‑First Infra</strong>: <code>ollama/ollama</code> sustains million‑star growth with native support for Kimi, GLM, DeepSeek, Qwen; <code>open‑webui</code> remains a favored local stack. Rust penetration in AI infra deepens (<code>codewhale</code>,</li>
+</ul>
+<hr>
+<p><em>This digest is auto-generated by <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a>.</em></p>
+]]></content:encoded>
+    </item>
     <item>
       <title>AI CLI 工具社区动态日报 2026-12-18</title>
       <link>https://duanyytop.github.io/agents-radar/#2026-12-18/ai-cli</link>
@@ -12168,169 +12361,6 @@
 <td><a href="https://www.anthropic.com/research/formal">https://www.anthropic.com/research/formal</a></td>
 </tr>
 </tbody></table>
-<hr>
-<p><em>This digest is auto-generated by <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a>.</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI 开源趋势日报 2026-11-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-19/ai-trending</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-19/ai-trending</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>AI 开源趋势日报 2026-11-19 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-11-19 05:05 UTC 📊 AI 开源趋势日报 | 2026-11-19 1. 今日速览 Agent Skills 标准化爆发：GitHub Trending 榜单前列被“智能体技能/插件规范”类项目霸榜（google-labs-code/stitch-skills、NVIDIA/SkillEvaluator、obra/superpowers、affaan-m/ECC），标志着 MCP（Model Context Protocol）与 Agent Skill 标准 正从概念落地为工程基建。 深度研究型 Agent 成新宠：google-research/paper-orchestra（+1.5k⭐）与 mvanhorn/last30days-skill（+1k⭐）双双登顶，多智能体协作完成长周期、多源信息综合的自动化科研/调研成为当前最热应用范式。 评估与护栏前置：NVIDIA 发布 SkillEvaluator，将技能的质量...</description>
-      <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-11-19</h1>
-<blockquote>
-<p>数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-11-19 05:05 UTC</p>
-</blockquote>
-<hr>
-<h1>📊 AI 开源趋势日报 | 2026-11-19</h1>
-<hr>
-<h2>1. 今日速览</h2>
-<ul>
-<li><strong>Agent Skills 标准化爆发</strong>：GitHub Trending 榜单前列被“智能体技能/插件规范”类项目霸榜（<code>google-labs-code/stitch-skills</code>、<code>NVIDIA/SkillEvaluator</code>、<code>obra/superpowers</code>、<code>affaan-m/ECC</code>），标志着 <strong>MCP（Model Context Protocol）与 Agent Skill 标准</strong> 正从概念落地为工程基建。</li>
-<li><strong>深度研究型 Agent 成新宠</strong>：<code>google-research/paper-orchestra</code>（+1.5k⭐）与 <code>mvanhorn/last30days-skill</code>（+1k⭐）双双登顶，多智能体协作完成<strong>长周期、多源信息综合</strong>的自动化科研/调研成为当前最热应用范式。</li>
-<li><strong>评估与护栏前置</strong>：NVIDIA 发布 <code>SkillEvaluator</code>，将技能的<strong>质量门禁、安全扫描、语义去重、CI 集成</strong>标准化，反映企业级落地对 Agent 可靠性的刚需。</li>
-<li><strong>本地化/隐私优先基建持续升温</strong>：<code>LEANN</code>（存储降 97%）、<code>RAGFlow</code>、<code>OpenViking</code> 等向量库与 RAG 引擎在 Topic 榜高星维持，<code>ollama</code>、<code>open-webui</code> 等本地运行栈稳居千万星级梯队。</li>
-<li><strong>垂直场景产品化加速</strong>：PPT 生成（<code>ppt-master</code>）、股票分析（<code>daily_stock_analysis</code>/<code>TradingAgents</code>）、短视频生成（<code>MoneyPrinterTurbo</code>）等垂直应用在 Topic 榜星标极高，显示“Agent + 领域知识”正快速变现。</li>
-</ul>
-<hr>
-<h2>2. 各维度热门项目</h2>
-<h3>🔧 AI 基础工具（框架、SDK、推理引擎、开发工具、CLI）</h3>
-<table>
-<thead>
-<tr>
-<th align="left">项目</th>
-<th align="left">Stars (总量 / 今日新增)</th>
-<th align="left">一句话说明</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong><a href="https://github.com/cursor/plugins">cursor/plugins</a></strong></td>
-<td align="left">0 / <strong>+314</strong></td>
-<td align="left">Cursor 官方插件规范与插件集，定义了 AI 编辑器工具链的扩展标准，是插件生态建设的基石。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/NVIDIA/SkillEvaluator">NVIDIA/SkillEvaluator</a></strong></td>
-<td align="left">0 / <strong>+312</strong></td>
-<td align="left">企业级 Agent 技能评估框架：质量门禁、安全扫描、语义去重、CI 模板化，解决“技能不可信”痛点。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></strong></td>
-<td align="left">0 / <strong>+365</strong></td>
-<td align="left">基于 MCP 标准的 Agent Skills 库，兼容 Gemini CLI、Claude Code、Cursor 等主流编码 Agent，推动技能互操作。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a></strong></td>
-<td align="left"><strong>306,683</strong> / <strong>+1,108</strong></td>
-<td align="left">Agent Harness 性能优化系统：技能、本能、记忆、安全一体化，极致压缩 Token 并提升编码 Agent 表现。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/ollama/ollama">ollama/ollama</a></strong></td>
-<td align="left"><strong>187,566</strong> / -</td>
-<td align="left">本地大模型运行标杆，支持 Kimi、GLM、DeepSeek、Qwen 等百余模型一键启动，隐私优先开发必备。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/huggingface/transformers">huggingface/transformers</a></strong></td>
-<td align="left"><strong>169,199</strong> / -</td>
-<td align="left">业界标准模型定义与推理框架，覆盖文本、视觉、音频、多模态，Hugging Face 生态核心。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/langchain-ai/langchain">langchain-ai/langchain</a></strong></td>
-<td align="left"><strong>149,860</strong> / -</td>
-<td align="left">Agent 工程化平台，提供链式编排、工具调用、记忆、RAG 等完整抽象，生态最丰富。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a></strong></td>
-<td align="left">0 / <strong>+24</strong></td>
-<td align="left">Intel 出品推理优化工具包，支持 CPU/GPU/NPU 异构加速，边缘端与本地部署核心组件。</td>
-</tr>
-</tbody></table>
-<h3>🤖 AI 智能体/工作流（Agent 框架、自动化、多智能体）</h3>
-<table>
-<thead>
-<tr>
-<th align="left">项目</th>
-<th align="left">Stars (总量 / 今日新增)</th>
-<th align="left">一句话说明</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong><a href="https://github.com/google-research/paper-orchestra">google-research/paper-orchestra</a></strong></td>
-<td align="left">0 / <strong>+1,524</strong></td>
-<td align="left"><strong>今日 Trending 冠军</strong>。多 Agent 自动撰写科研论文框架：从文献综述、实验设计到代码生成、论文撰写全流程自动化。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></strong></td>
-<td align="left">0 / <strong>+1,059</strong></td>
-<td align="left">跨平台深度调研 Agent Skill：覆盖 Reddit、X、YouTube、HN、Polymarket、Web，输出有据可查的综合报告。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></strong></td>
-<td align="left">0 / <strong>+389</strong></td>
-<td align="left">“让所有软件变 Agent-Native”，通过 CLI Hub 统一调度任意命令行工具，打通传统软件与 LLM 交互鸿沟。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/obra/superpowers">obra/superpowers</a></strong></td>
-<td align="left">0 / <strong>+822</strong></td>
-<td align="left">Agentic Skills 框架与方法论：定义技能原子化、可组合、可版本化的工程规范，附配套开发流程。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></strong></td>
-<td align="left">0 / <strong>+325</strong></td>
-<td align="left">公平代码工作流自动化平台，原生内置 AI 节点，400+ 集成，可视化编排 + 代码扩展，企业级落地首选。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/langgenius/dify">langgenius/dify</a></strong></td>
-<td align="left"><strong>161,463</strong> / -</td>
-<td align="left">一站式 Agentic Workflow/RAG 平台，支持云/私有化部署，可视化编排、模型管理、可观测性完备。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/browser-use/browser-use">browser-use/browser-use</a></strong></td>
-<td align="left"><strong>121,458</strong> / -</td>
-<td align="left">开源浏览器 Agent 库，提供隐身浏览器、云端托管 API，让 Agent 像人一样操作网页完成复杂任务。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale</a></strong></td>
-<td align="left"><strong>41,183</strong> / -</td>
-<td align="left">Rust 编写的终端编码 Agent，支持任务拆分多 Agent 协作，全代码开源、模型无关、极致可控。</td>
-</tr>
-</tbody></table>
-<h3>📦 AI 应用（具体产品、垂直场景方案）</h3>
-<table>
-<thead>
-<tr>
-<th align="left">项目</th>
-<th align="left">Stars (总量 / 今日新增)</th>
-<th align="left">一句话说明</th>
-</tr>
-</thead>
-<tbody><tr>
-<td align="left"><strong><a href="https://github.com/hugohe3/ppt-master">hugohe3/ppt-master</a></strong></td>
-<td align="left"><strong>78,365</strong> / -</td>
-<td align="left">文档/主题一键生成<strong>原生 PPTX</strong>（形状、动画、图表、母版、语音备注），而非 Markdown 渲染，办公刚需杀手级应用。</td>
-</tr>
-<tr>
-<td align="left"><strong><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a></strong></td>
-<td align="left"><strong>73,399</strong> / -</td>
-<td align="left">LLM 多市</td>
-</tr>
-</tbody></table>
-<hr>
-<p><em>本日报由 <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Open Source Trends 2026-11-19</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-19/ai-trending-en</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-19/ai-trending-en</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>AI Open Source Trends 2026-11-19 Sources: GitHub Trending + GitHub Search API | Generated: 2026-11-19 05:05 UTC ⚠️ Trending report generation failed. This digest is auto-generated by agents-radar.</description>
-      <content:encoded><![CDATA[<h1>AI Open Source Trends 2026-11-19</h1>
-<blockquote>
-<p>Sources: GitHub Trending + GitHub Search API | Generated: 2026-11-19 05:05 UTC</p>
-</blockquote>
-<hr>
-<p>⚠️ Trending report generation failed.</p>
 <hr>
 <p><em>This digest is auto-generated by <a href="https://github.com/bianzhilong2-ctrl/agents-radar">agents-radar</a>.</em></p>
 ]]></content:encoded>
